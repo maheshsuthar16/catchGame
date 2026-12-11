@@ -1,0 +1,61 @@
+[2026-12-11T03:40:50.670Z][INFO] Command-line: /Applications/Unity/Hub/Editor/6000.6.12f1/Unity.app/Contents/Helpers/PackageManager/Server/UnityPackageManager server -s 2138 --ipc-path /tmp/Unity-Upm-2138.sock -l 2 --log-file /Users/mahesh/CatchGame/Logs/upm.log
+[2026-12-11T03:40:50.677Z][INFO] IPC server started (IPC path=/tmp/Unity-Upm-2138.sock).
+[2026-12-11T03:40:50.678Z][INFO] Hint: To connect to this UPM instance, launch Unity with the command-line parameter -upmIpcPath Upm-2138.
+[2026-12-11T03:40:51.540Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-11T03:40:51.665Z][INFO] project:list-packages --> 200 (125 ms)
+[2026-12-11T03:40:51.873Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-11T03:40:51.886Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-11T03:40:51.894Z][INFO] config:project:get-registries --> 200 (8 ms)
+[2026-12-11T03:40:52.027Z][INFO] project:list-packages --> 200 (154 ms)
+[2026-12-11T03:40:53.991Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-11T03:40:54.004Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-11T03:40:54.099Z][INFO] project:list-packages --> 200 (108 ms)
+[2026-12-11T03:40:54.118Z][INFO] project:list-packages --> 200 (114 ms)
+[2026-12-11T03:40:54.160Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-11T03:40:54.227Z][INFO] project:list-packages --> 200 (67 ms)
+[2026-12-11T03:40:54.272Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-11T03:40:54.275Z][INFO] config:project:get-registries --> 200 (3 ms)
+[2026-12-11T03:40:54.657Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.collab-proxy"
+}
+[2026-12-11T03:40:58.542Z][INFO] packages:get-packageinfo --> 200 (3885 ms)
+[2026-12-11T03:41:05.120Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-11T03:41:05.185Z][INFO] project:list-packages --> 200 (65 ms)
+[2026-12-11T03:41:08.679Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-11T03:41:11.566Z][INFO] project:list-packages --> 200 (2887 ms)
+[2026-12-11T04:09:31.492Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-11T04:09:31.606Z][INFO] project:list-packages --> 200 (116 ms)
+[2026-12-11T04:09:31.620Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-11T04:09:31.691Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-11T04:09:31.693Z][INFO] project:list-packages --> 200 (73 ms)
+[2026-12-11T04:09:31.694Z][INFO] config:project:get-registries --> 200 (3 ms)
+[2026-12-11T04:09:31.876Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.collab-proxy"
+}
+[2026-12-11T04:09:32.702Z][INFO] packages:get-packageinfo --> 200 (826 ms)
+[2026-12-11T05:55:15.235Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-11T05:55:15.758Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-11T05:55:18.873Z][INFO] project:list-packages --> 200 (3640 ms)
+[2026-12-11T05:55:18.873Z][INFO] project:list-packages --> 200 (3115 ms)
+[2026-12-11T08:03:08.966Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-11T08:03:09.890Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-11T08:03:12.384Z][INFO] project:list-packages --> 200 (2494 ms)
+[2026-12-11T08:03:12.384Z][INFO] project:list-packages --> 200 (3418 ms)

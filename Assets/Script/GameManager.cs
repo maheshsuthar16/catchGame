@@ -1,0 +1,18 @@
+using UnityEngine;
+
+public class GameManager : MonoBehaviour
+{
+    public static GameManager Instance;
+    public int score= 0;
+
+    void Awake()
+    {
+        Instance = this;
+    }
+
+    public void AddScore(int value)
+    {
+        score += value;
+        Debug.Log("Score:" + score);
+    }
+}
