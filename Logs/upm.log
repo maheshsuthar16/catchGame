@@ -59,3 +59,17 @@ params: {}
 params: {}
 [2026-12-11T08:03:12.384Z][INFO] project:list-packages --> 200 (2494 ms)
 [2026-12-11T08:03:12.384Z][INFO] project:list-packages --> 200 (3418 ms)
+[2026-12-11T08:44:56.558Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-11T08:44:56.683Z][INFO] project:list-packages --> 200 (127 ms)
+[2026-12-11T08:44:56.687Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-11T08:44:56.762Z][INFO] project:list-packages --> 200 (75 ms)
+[2026-12-11T08:44:56.765Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-11T08:44:56.767Z][INFO] config:project:get-registries --> 200 (2 ms)
+[2026-12-11T08:44:56.957Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.collab-proxy"
+}
+[2026-12-11T08:44:58.543Z][INFO] packages:get-packageinfo --> 200 (1586 ms)

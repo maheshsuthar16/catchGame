@@ -308,3 +308,59 @@ Memory consumption went from 208.0 MB to 205.0 MB.
 Total: 4.281458 ms (FindLiveObjects: 0.243792 ms CreateObjectMapping: 0.074625 ms MarkObjects: 3.684958 ms  DeleteObjects: 0.201667 ms)
 
 Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+Thread 0x178ab7000 may have been prematurely finalized
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Native extension for OSXStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.354 seconds
+Domain Reload Profiling: 782ms
+	BeginReloadAssembly (143ms)
+		DisableScriptedObjects (10ms)
+		CreateAndSetChildDomain (31ms)
+	RebuildCommonClasses (4ms)
+	RebuildNativeTypeToScriptingClass (8ms)
+	initialDomainReloadingComplete (21ms)
+	LoadAllAssembliesAndSetupDomain (252ms)
+		LoadAssemblies (137ms)
+		TypeCache.Refresh (10ms)
+		AnalyzeDomain (78ms)
+			BuildScriptInfoCaches (75ms)
+	FinalizeReload (355ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (50ms)
+			ProcessInitializeOnLoadAttributes (170ms)
+			ProcessInitializeOnLoadMethodAttributes (30ms)
+		AwakeInstancesAfterBackupRestoration (9ms)
+WARNING: Shader Unsupported: 'Universal Render Pipeline/VR/SpatialMapping/Wireframe' - All subshaders removed
+WARNING: Shader Did you use #pragma only_renderers and omit this platform?
+WARNING: Shader If subshaders removal was intentional, you may have forgotten turning Fallback off?
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Unloading 26 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7582 unused Assets / (5.7 MB). Loaded Objects now: 8573.
+Memory consumption went from 223.8 MB to 218.1 MB.
+Total: 5.613917 ms (FindLiveObjects: 0.388916 ms CreateObjectMapping: 0.125334 ms MarkObjects: 3.956583 ms  DeleteObjects: 0.917542 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-11T08:44:59.513484Z
+  Time since last request: 9377.90406766600063 seconds.
+  importAddress: GUID: 744e85da0b7e246ab81e64d685b1795c - Path: Assets/Script/ObjectSpawner.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 744e85da0b7e246ab81e64d685b1795c - Path: Assets/Script/ObjectSpawner.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 744e85da0b7e246ab81e64d685b1795c' -> (Import Result ID: 'f71f110494f40d75e7e6539cd9be0165') in 0.056 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1a69dd29040e59415971a1bd1932d6dd DependenciesID=d6e9f68a56f6afac1c6ab0e939390dcc StaticDependenciesID=3b191da21cf3f9c5d96abdd78679cbcd 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0

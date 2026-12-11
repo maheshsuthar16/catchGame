@@ -663,3 +663,144 @@ Asset Pipeline Refresh (id=2872ac200c91646b286a53ff87573ce2): Total: 0.191 secon
 [Worker0] Imported GUID: 00000000000000003000000000000000 - Path: ProjectSettings/TagManager.asset - Importer: PreviewImporter -> (ImportResultId: 'ddace226f56c8a78b624dbe345a4446d') in 0.054519292 seconds
 Asset Pipeline Refresh (id=ebc105d308f6e418286e1c53235a3b51): Total: 0.101 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
 Asset Pipeline Refresh (id=8125d9286a4ce4514a6ab0d3dcb2ab65): Total: 0.106 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
+AssetDatabase: script compilation time: 0.011244s
+[Licensing::Client] Successfully resolved entitlement details
+Starting: /Applications/Unity/Hub/Editor/6000.6.12f1/Unity.app/Contents/Resources/BuildPipeline/bee_backend --ipc --defer-dag-verification --dagfile="Library/Bee/200b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: /Users/mahesh/CatchGame
+ExitCode: 0 Duration: 1s336ms
+[ 871/1167  0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[1163/1167  1s] Csc Library/Bee/artifacts/200b0aE.dag/Assembly-CSharp.dll (+2 others)
+[1164/1167  0s] ILPostProcess Library/Bee/artifacts/200b0aE.dag/post-processed/Assembly-CSharp.dll (+pdb)
+Processing assembly Library/Bee/artifacts/200b0aE.dag/Assembly-CSharp.dll, with 145 defines and 377 references
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+1 processor(s) skipped this assembly
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[1165/1167  0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.dll
+[1166/1167  0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.pdb
+*** Tundra build success (1.31 seconds), 5 items updated, 1167 evaluated
+Total cache size 113809824
+Total cache size after purge 113809824, took 00:00:00.0727693
+Reloading assemblies after forced synchronous recompile.
+Begin MonoManager ReloadAssembly
+2026-12-11 14:14:55.331 Unity[2138:85218] NSEventModifierFlagFunction specified to -setKeyEquivalentModifierMask: for item <NSMenuItem: 0x7879140640 SDF, ke='Command-F12'>, but is only supported for system-provided menu items; will not be used
+Refreshing native plugins compatible for Editor in 2.07 ms, found 3 plugins.
+Native extension for OSXStandalone target not found
+Native extension for WebGL target not found
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+2026-12-11 14:14:56.511 Unity[2138:85218] NSEventModifierFlagFunction specified to -setKeyEquivalentModifierMask: for item <NSMenuItem: 0x78791438e0 SDF, ke='Command-F12'>, but is only supported for system-provided menu items; will not be used
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.956 seconds
+Domain Reload Profiling: 1578ms
+	BeginReloadAssembly (381ms)
+		DisableScriptedObjects (65ms)
+		CreateAndSetChildDomain (182ms)
+	RebuildCommonClasses (7ms)
+	RebuildNativeTypeToScriptingClass (8ms)
+	initialDomainReloadingComplete (26ms)
+	LoadAllAssembliesAndSetupDomain (200ms)
+		LoadAssemblies (94ms)
+		TypeCache.Refresh (9ms)
+		AnalyzeDomain (85ms)
+			BuildScriptInfoCaches (74ms)
+			ResolveRequiredComponents (10ms)
+	FinalizeReload (956ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (200ms)
+			ProcessInitializeOnLoadAttributes (178ms)
+			ProcessInitializeOnLoadMethodAttributes (69ms)
+		AwakeInstancesAfterBackupRestoration (270ms)
+Importing 'GUID: fb78134ddae2b45c88151af83c2b1076 - Path: Assets/Prefab/ObjectSpawner.prefab' with importer (PrefabImporter)
+Imported 'GUID: fb78134ddae2b45c88151af83c2b1076' -> (Import Result ID: 'c88f39155f5d04f983b4354990e64acb') in 0.011 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=936efd02d3c54cfc3f764847f84972ca DependenciesID=e9fd55dbf8c1aa3abc023b8e7b370ea1 StaticDependenciesID=197772e8d9904c96affaa92d67d71180 
+
+Asset Pipeline Refresh (id=b8826860406374261a6fcf59cc1ea3f7): Total: 4.019 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=2 ms, native=1541 ms
+		Asset DB Callback time: managed=23 ms, native=7 ms
+		Scripting: domain reloads=1, domain reload time=656 ms, compile time=3 ms, other=0 ms
+		Project Asset Count: scripts=1691, non-scripts=3311
+		Asset File Changes: new=0, changed=2, moved=0, deleted=0
+		Scan Filter Count: 1
+	InvokePackagesCallback: 0.458ms
+	ApplyChangesToAssetFolders: 0.130ms
+	Scan: 274.697ms
+	Collect global state as custom dependencies: 1.392ms
+	ProcessAssetsWithTransientArtifactChanges: 3.008ms
+	CategorizeAssets: 124.957ms
+	CompileScripts: 2.871ms
+	ImportOutOfDateAssets: 976.952ms (960.652ms without children)
+		ImportManagerImport: 14.493ms (0.995ms without children)
+		CollectScriptTypesHashes: 3.005ms
+		ReloadNativeAssets: 0.526ms
+		UnloadImportedAssets: 0.380ms
+		ReloadImportedAssets: 1.090ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.422ms
+		ImportSchedulerStart: 0.462ms
+	PostProcessAllAssets: 24.092ms
+		PostProcessCallbackCreateDeferredMaterials 0.216ms
+		XRBuildSystem.XRAssetImported 0.071ms
+		MonoPostProcessAllAssets: 23.040ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 4.280ms
+			SyncVS.PostprocessSyncProject 2.747ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 2.597ms
+			AssetChangedListener.OnPostprocessAllAssets 1.976ms
+			AssetPostprocessor.OnPostprocessAllAssets 1.293ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 0.667ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 0.598ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.500ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 0.437ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 0.329ms
+			MaterialPostprocessor.OnPostprocessAllAssets 0.276ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.256ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.249ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.214ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.205ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.191ms
+			SpriteEditorTexturePostprocessor.OnPostprocessAllAssets 0.180ms
+			SpriteSlicePostprocessor.OnPostprocessAllAssets 0.136ms
+			SpriteShapeAssetPostProcessor.OnPostprocessAllAssets 0.135ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.120ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.119ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 0.111ms
+			PostProcessor.OnPostprocessAllAssets 0.103ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 0.094ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.093ms
+			AssetEvents.OnPostprocessAllAssets 0.077ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 0.073ms
+			UVCSAssetPostprocessor.OnPostprocessAllAssets 0.071ms
+			SpriteLibraryAssetPostprocessor.OnPostprocessAllAssets 0.066ms
+	PostAssetChangesProfiler: 2.772ms
+	PersistCurrentRevisions: 0.152ms
+	GenerateScriptTypeHashes: 1.207ms
+	GenerateScriptTypeSerializationHashes: 2.230ms
+	Untracked: 688.543ms
+
+[Licensing::Client] Successfully resolved entitlement details
+2026-12-11 14:14:57.992 Unity[2138:85218] NSEventModifierFlagFunction specified to -setKeyEquivalentModifierMask: for item <NSMenuItem: 0x78790ccbe0 SDF, ke='Command-F12'>, but is only supported for system-provided menu items; will not be used
+2026-12-11 14:14:57.994 Unity[2138:85218] NSEventModifierFlagFunction specified to -setKeyEquivalentModifierMask: for item <NSMenuItem: 0x78791432a0 SDF, ke='Command-F12'>, but is only supported for system-provided menu items; will not be used
+[Licensing::Client] Successfully resolved entitlement details
+2026-12-11 14:14:58.099 Unity[2138:85218] NSEventModifierFlagFunction specified to -setKeyEquivalentModifierMask: for item <NSMenuItem: 0x78791438e0 SDF, ke='Command-F12'>, but is only supported for system-provided menu items; will not be used
+[Worker0] Imported GUID: fb78134ddae2b45c88151af83c2b1076 - Path: Assets/Prefab/ObjectSpawner.prefab - Importer: PreviewImporter -> (ImportResultId: 'd2bb1c3644f85a2c5d180cc2f9af74b2') in 0.023199333 seconds
+[Licensing::Client] Successfully resolved entitlement details
+[Worker0] Imported GUID: 127102910d10c4c9d9925a086418832e - Path: Assets/Script/GameManager.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '00dd0028174780f2765c5738176f4c15') in 0.072274291 seconds
+[Worker1] Imported GUID: 744e85da0b7e246ab81e64d685b1795c - Path: Assets/Script/ObjectSpawner.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'f71f110494f40d75e7e6539cd9be0165') in 0.075209792 seconds
+Asset Pipeline Refresh (id=c599f0042ed38494fb6de1a447c190f5): Total: 0.089 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=c5e4b5d52ca934372b9ecfd30acffa71): Total: 0.084 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=f140dc163d53b44f79705eae9ca9cab8): Total: 0.095 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=b16e6637dce874852a30b3d6fd1441f5): Total: 0.113 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=6275d1fb2109c427f84922039f279350): Total: 0.081 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+2026-12-11 14:19:16.713 Unity[2138:85218] NSEventModifierFlagFunction specified to -setKeyEquivalentModifierMask: for item <NSMenuItem: 0x7879147ca0 SDF, ke='Command-F12'>, but is only supported for system-provided menu items; will not be used
+Script 'Foo.cs' will not be compiled because it exists outside the Assets folder and does not to belong to any assembly definition file.
+Script 'Foo.cs' will not be compiled because it exists outside the Assets folder and does not to belong to any assembly definition file.
+Asset Pipeline Refresh (id=5d0712b3cb4e94d559dae35229fdbf8d): Total: 0.092 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Script 'Foo.cs' will not be compiled because it exists outside the Assets folder and does not to belong to any assembly definition file.
+Script 'Foo.cs' will not be compiled because it exists outside the Assets folder and does not to belong to any assembly definition file.
+Asset Pipeline Refresh (id=adb002c3234b841f581ce8c5a06d2e52): Total: 0.085 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=7770399e3bd464c15819d78bb999c8ab): Total: 0.077 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=0d0d7e69a7182416f89ba1a3a4af5da2): Total: 0.088 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=0dcaef736611a4a97a609b3bb1b3cee8): Total: 0.080 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=2d3385d82a6d64b2faa468942e8a1b03): Total: 0.078 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
