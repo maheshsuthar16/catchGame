@@ -7,9 +7,19 @@ public class ObjectSpawner : MonoBehaviour
     public float spawnRange = 7f;
     private float timer = 0f;
     
+    void Start()
+    {
+        Debug.Log("ObjectSpawner initialized");
+    }
+
+    
 
     void Update()
     {
+        if (Input.GetKeyDown(KeyCode.Space))
+{
+    Debug.LogWarning("Player script is working!");
+}
         timer += Time.deltaTime;
         if(timer >= spawnInterval)
         {

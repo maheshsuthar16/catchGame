@@ -4,7 +4,7 @@ public class PlayerController : MonoBehaviour
 {
     public float speed = 5f;
     public float boundary = 7f;
-        void Start()
+    void Start()
     {
         
     }
@@ -17,8 +17,5 @@ public class PlayerController : MonoBehaviour
         Vector3 position = transform.position;
         position.x = Mathf.Clamp(position.x, -boundary , boundary);
         transform.position = position;
-
-        
-    
     }
 }

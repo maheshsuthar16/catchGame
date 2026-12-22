@@ -7,22 +7,22 @@ Darwin version:          27.2.0
 Architecture:            arm64
 Running under Rosetta:   NO
 Available memory:        16384 MB
-Date:                    2026-12-11T03:40:50Z
-VBCSCompilerPreWarmer: watching VBCSCompiler (PID 2139)
-VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 2141)
-VBCSCompiler prewarm took 1.88 ms
+Date:                    2026-12-14T05:49:40Z
+VBCSCompilerPreWarmer: watching VBCSCompiler (PID 16598)
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 16600)
+VBCSCompiler prewarm took 6.66 ms
 [Licensing::Module] Trying to connect to existing licensing client channel...
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-mahesh" at "2026-12-11T03:40:50.462484Z"
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-mahesh" at "2026-12-14T05:49:40.502723Z"
 [Licensing::Client] Handshaking with LicensingClient:
   Version:                 1.19.0+4cc3dda
-  Session Id:              d879069636074a5591b9682a20f1044c
+  Session Id:              15363d1eb96d4b9988aafea9e017f473
   Correlation Id:          b8c69dff91dd0916aff9267c814419d3
-  External correlation Id: 2377664704641727952
+  External correlation Id: 6577228409712836392
   Machine Id:              Tqa3f/tz79g4brn9t2rNEuzSnJ4=
-[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-mahesh" (connect: 0.00s, validation: 0.00s, handshake: 0.03s)
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-mahesh-notifications" at "2026-12-11T03:40:50.492653Z"
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-mahesh" (connect: 0.00s, validation: 0.00s, handshake: 0.04s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-mahesh-notifications" at "2026-12-14T05:49:40.546086Z"
 [Licensing::Client] Successfully updated the access token
-[Licensing::Module] Successfully updated the access token zwKeWaN4S0...
+[Licensing::Module] Successfully updated the access token NFN7pte4pH...
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Module] License group:
   Id: 13469908286845-maheshsuthar242-UnityProStuXXXX
@@ -31,7 +31,7 @@ VBCSCompiler prewarm took 1.88 ms
   Expiration: 2027-04-14T08:36:51Z
 [Licensing::Client] Successfully updated license, isAsync: True, time: 0.00
 [Licensing::Client] Successfully resolved entitlement details
-[Licensing::Module] Licensing Background thread has ended after 0.03s
+[Licensing::Module] Licensing Background thread has ended after 0.05s
 
 COMMAND LINE ARGUMENTS:
 /Applications/Unity/Hub/Editor/6000.6.12f1/Unity.app/Contents/MacOS/Unity
@@ -47,7 +47,7 @@ LicenseClient-mahesh
 -hubSessionId
 c12cf2ab-6bd8-4032-bd65-b2a81eaed7ad
 -accessToken
-zwKeWaN4S0zj-pcuBG8U69QOJkyxknwRyAtWfSBJGD800cf
+NFN7pte4pH1lrvQEF0EmEg0Xc8UV6QDsh46EHEFO0m400cf
 Successfully changed project path to: /Users/mahesh/CatchGame
 /Users/mahesh/CatchGame
 [UnityMemory] Configuration Parameters - Can be set up in boot.config
@@ -89,13 +89,16 @@ Successfully changed project path to: /Users/mahesh/CatchGame
     "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
 Player connection [8759251712]  Target information:
 
-Player connection [8759251712]  * "[IP] 192.168.0.100 [Port] 55504 [Flags] 2 [Guid] 1382442647 [EditorId] 1382442647 [Version] 1048832 [Id] OSXEditor(0,Mahesh-Suthars-MacBook-Air.local) [Debug] 1 [PackageName] OSXEditor [ProjectName] Editor" 
+Player connection [8759251712]  * "[IP] 192.168.0.100 [Port] 55504 [Flags] 2 [Guid] 3266673758 [EditorId] 3266673758 [Version] 1048832 [Id] OSXEditor(0,Mahesh-Suthars-MacBook-Air.local) [Debug] 1 [PackageName] OSXEditor [ProjectName] Editor" 
 
 Player connection [8759251712] Host joined multi-casting on [225.0.0.222:54997]...
 Player connection [8759251712] Host joined alternative multi-casting on [225.0.0.222:34997]...
 Input System module state changed to: Initialized.
 [Physics::Module] Initialized fallback backend.
 [Physics::Module] Id: 0xdecafbad
+[Package Manager] Connected to IPC stream "Upm-16597" after 0.1 seconds.
+[Licensing::Client] Successfully resolved entitlement details
+Library Redirect Path: Library/
 Initialising UDS system complete:
   - System type: Client
   - Resource namespace: 2cd550210a5b4a3881ae5d30644834dc
@@ -104,9 +107,6 @@ Initialising UDS system complete:
   - Command buffer size: 8192
   - Hashmap size: 4194304
   - Service connected: false
-[Package Manager] Connected to IPC stream "Upm-2138" after 0.0 seconds.
-[Licensing::Client] Successfully resolved entitlement details
-Library Redirect Path: Library/
 Launching Unity Data Store - /Applications/Unity/Hub/Editor/6000.6.12f1/Unity.app/Contents/Helpers/Unity.DataStore 
 Unity Data Store artifact dir = Library/DataStore, working dir = /Users/mahesh/CatchGameUnity Data Store running and initialised
 [Physics::Module] Selected backend (deferred post-plugins).
@@ -136,7 +136,7 @@ Mono path[0] = '/Applications/Unity/Hub/Editor/6000.6.12f1/Unity.app/Contents/Re
 Mono path[1] = '/Applications/Unity/Hub/Editor/6000.6.12f1/Unity.app/Contents/Resources/Scripting/BCLExtensions/runtime/netstandard2.1'
 Mono path[2] = '/Applications/Unity/Hub/Editor/6000.6.12f1/Unity.app/Contents/Resources/Scripting/MonoBleedingEdge/lib/mono/unityjit-macos'
 Mono config path = '/Applications/Unity/Hub/Editor/6000.6.12f1/Unity.app/Contents/Resources/Scripting/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56138
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56597
 CodeReloadManager initialized
 ImportWorker Server TCP listen port: 0
 AcceleratorClientConnectionCallback - disconnected - :0
@@ -144,28 +144,28 @@ Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
 Register platform support module: /Applications/Unity/Hub/Editor/6000.6.12f1/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
 Register platform support module: /Applications/Unity/Hub/Editor/6000.6.12f1/PlaybackEngines/MacStandaloneSupport/UnityEditor.OSXStandalone.Extensions.dll
-Registered in 0.001063 seconds.
+Registered in 0.001115 seconds.
 Native extension for OSXStandalone target not found
 Native extension for WebGL target not found
 Package Manager log level set to [2]
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Scripting: successfully reloaded assembly
-- Finished resetting the current domain, in  0.529 seconds
-Domain Reload Profiling: 803ms
-	BeginReloadAssembly (74ms)
-		CreateAndSetChildDomain (8ms)
-	RebuildNativeTypeToScriptingClass (13ms)
-	initialDomainReloadingComplete (27ms)
-	LoadAllAssembliesAndSetupDomain (156ms)
-		LoadAssemblies (67ms)
-		TypeCache.Refresh (114ms)
-			TypeCache.ScanAssembly (104ms)
-		AnalyzeDomain (1ms)
-	FinalizeReload (530ms)
+- Finished resetting the current domain, in  0.548 seconds
+Domain Reload Profiling: 798ms
+	BeginReloadAssembly (73ms)
+		CreateAndSetChildDomain (21ms)
+	RebuildNativeTypeToScriptingClass (8ms)
+	initialDomainReloadingComplete (24ms)
+	LoadAllAssembliesAndSetupDomain (143ms)
+		LoadAssemblies (52ms)
+		TypeCache.Refresh (103ms)
+			TypeCache.ScanAssembly (96ms)
+		AnalyzeDomain (0ms)
+	FinalizeReload (548ms)
 		SetupLoadedEditorAssemblies (0ms)
-			BeforeProcessingInitializeOnLoad (50ms)
-			ProcessInitializeOnLoadAttributes (42ms)
-			ProcessInitializeOnLoadMethodAttributes (335ms)
+			BeforeProcessingInitializeOnLoad (48ms)
+			ProcessInitializeOnLoadAttributes (41ms)
+			ProcessInitializeOnLoadMethodAttributes (368ms)
 [Licensing::Client] Successfully resolved entitlement details
 Application.AssetDatabase Initial Refresh Start
 [Package Manager] Restoring resolved packages state from cache
@@ -253,9 +253,10 @@ warn: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
       Assembly system.runtime.interopservices.windowsruntime has duplicate hint path. Ignoring "/Applications/Unity/Hub/Editor/6000.6.12f1/Unity.app/Contents/Resources/Scripting/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Runtime.InteropServices.WindowsRuntime.dll" in favor of "/Applications/Unity/Hub/Editor/6000.6.12f1/Unity.app/Contents/Resources/Scripting/NetStandard/Extensions/2.0.0/System.Runtime.InteropServices.WindowsRuntime.dll"
 warn: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
       Assembly system.componentmodel.composition has duplicate hint path. Ignoring "/Applications/Unity/Hub/Editor/6000.6.12f1/Unity.app/Contents/Resources/Scripting/UnityReferenceAssemblies/unity-4.8-api/System.ComponentModel.Composition.dll" in favor of "/Applications/Unity/Hub/Editor/6000.6.12f1/Unity.app/Contents/Resources/Scripting/NetStandard/compat/2.1.0/shims/netfx/System.ComponentModel.Composition.dll"
-ExitCode: 0 Duration: 0s523ms
+ExitCode: 0 Duration: 0s486ms
 [ 871/1167  0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
 [1163/1167  0s] Csc Library/Bee/artifacts/200b0aE.dag/Assembly-CSharp.dll (+2 others)
+Assets/Script/FallingObject.cs(8,18): warning CS0414: The field 'FallingObject.isCaught' is assigned but its value is never used
 [1164/1167  0s] ILPostProcess Library/Bee/artifacts/200b0aE.dag/post-processed/Assembly-CSharp.dll (+pdb)
 Processing assembly Library/Bee/artifacts/200b0aE.dag/Assembly-CSharp.dll, with 145 defines and 377 references
 processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
@@ -263,546 +264,615 @@ processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.Burst
 running Unity.Jobs.CodeGen.JobsILPostProcessor
 [1165/1167  0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.dll
 [1166/1167  0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.pdb
-*** Tundra build success (0.51 seconds), 5 items updated, 1167 evaluated
-AssetDatabase: script compilation time: 1.002385s
+*** Tundra build success (0.47 seconds), 5 items updated, 1167 evaluated
+Assets/Script/FallingObject.cs(8,18): warning CS0414: The field 'FallingObject.isCaught' is assigned but its value is never used
+AssetDatabase: script compilation time: 0.843725s
 Total cache size 113809824
-Total cache size after purge 113809824, took 00:00:00.1023425
+Total cache size after purge 113809824, took 00:00:00.1003072
 Begin MonoManager ReloadAssembly
 'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
 'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-Refreshing native plugins compatible for Editor in 2.24 ms, found 3 plugins.
 Native extension for OSXStandalone target not found
 Native extension for WebGL target not found
 ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
 Scripting: successfully reloaded assembly
-- Finished resetting the current domain, in  0.502 seconds
-Domain Reload Profiling: 930ms
-	BeginReloadAssembly (85ms)
+- Finished resetting the current domain, in  0.480 seconds
+Domain Reload Profiling: 878ms
+	BeginReloadAssembly (80ms)
 		DisableScriptedObjects (7ms)
-		CreateAndSetChildDomain (22ms)
+		CreateAndSetChildDomain (18ms)
 	RebuildCommonClasses (4ms)
 	RebuildNativeTypeToScriptingClass (8ms)
-	initialDomainReloadingComplete (20ms)
-	LoadAllAssembliesAndSetupDomain (310ms)
-		LoadAssemblies (144ms)
-		TypeCache.Refresh (93ms)
-			TypeCache.ScanAssembly (82ms)
-		AnalyzeDomain (35ms)
-			BuildScriptInfoCaches (31ms)
+	initialDomainReloadingComplete (19ms)
+	LoadAllAssembliesAndSetupDomain (286ms)
+		LoadAssemblies (127ms)
+		TypeCache.Refresh (92ms)
+			TypeCache.ScanAssembly (83ms)
+		AnalyzeDomain (32ms)
+			BuildScriptInfoCaches (28ms)
 			ResolveRequiredComponents (3ms)
-	FinalizeReload (502ms)
+	FinalizeReload (480ms)
 		SetupLoadedEditorAssemblies (0ms)
-			BeforeProcessingInitializeOnLoad (49ms)
-			ProcessInitializeOnLoadAttributes (221ms)
-			ProcessInitializeOnLoadMethodAttributes (93ms)
+			BeforeProcessingInitializeOnLoad (48ms)
+			ProcessInitializeOnLoadAttributes (210ms)
+			ProcessInitializeOnLoadMethodAttributes (94ms)
 		AwakeInstancesAfterBackupRestoration (7ms)
 Starting new worker id: 0 with log in /Users/mahesh/CatchGame/Logs/AssetImportWorkerHW0.log
 
-Asset Pipeline Refresh (id=fb78ed6a8128c4b8796e50743af419ce): Total: 2.870 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+Asset Pipeline Refresh (id=70289614890f744149d70480c759cf56): Total: 2.506 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
 	(Values over 0.05ms)
 	Summary:
 		Imports: total=0 (actual=0, local cache=0, cache server=0)
-		Asset DB Process Time: managed=0 ms, native=1224 ms
-		Asset DB Callback time: managed=104 ms, native=66 ms
-		Scripting: domain reloads=1, domain reload time=445 ms, compile time=1003 ms, other=26 ms
-		Project Asset Count: scripts=1690, non-scripts=3309
-		Asset File Changes: new=0, changed=1, moved=0, deleted=0
+		Asset DB Process Time: managed=0 ms, native=1053 ms
+		Asset DB Callback time: managed=105 ms, native=56 ms
+		Scripting: domain reloads=1, domain reload time=416 ms, compile time=845 ms, other=29 ms
+		Project Asset Count: scripts=1710, non-scripts=3450
+		Asset File Changes: new=0, changed=3, moved=0, deleted=0
 		Scan Filter Count: 1
-	InvokePackagesCallback: 7.174ms
-	ApplyChangesToAssetFolders: 0.196ms
-	Scan: 502.516ms
-	Collect global state as custom dependencies: 9.412ms
-	OnSourceAssetsModified: 0.683ms
-	CategorizeScriptCompilationAssets: 34.177ms
-	ProcessAssetsWithTransientArtifactChanges: 34.592ms
-	CategorizeAssets: 39.394ms
-	CompileScripts: 1003.355ms
-	ImportOutOfDateAssets: 511.135ms (507.419ms without children)
-		ReloadNativeAssets: 0.252ms
-		UnloadImportedAssets: 1.638ms
-		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.422ms
-		ImportSchedulerStart: 1.404ms
-	PostProcessAllAssets: 161.510ms
-		VCAutoAddAssetPostprocess 57.525ms
-		PostProcessCallbackCreateDeferredMaterials 0.224ms
+	InvokePackagesCallback: 4.790ms
+	ApplyChangesToAssetFolders: 0.193ms
+	Scan: 356.563ms
+	Collect global state as custom dependencies: 8.967ms
+	OnSourceAssetsModified: 0.562ms
+	CategorizeScriptCompilationAssets: 35.569ms
+	ProcessAssetsWithTransientArtifactChanges: 35.098ms
+	CategorizeAssets: 37.757ms
+	CompileScripts: 844.584ms
+	ImportOutOfDateAssets: 486.650ms (483.481ms without children)
+		UnloadImportedAssets: 1.606ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.435ms
+		ImportSchedulerStart: 1.105ms
+	PostProcessAllAssets: 155.464ms
+		VCAutoAddAssetPostprocess 50.261ms
 		XRBuildSystem.XRAssetImported 0.085ms
-		MonoPostProcessAllAssets: 103.487ms
-			AssetPostprocessor.OnPostprocessAllAssets 66.623ms
-			StyleCatalogPostProcessor.OnPostprocessAllAssets 9.257ms
-			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 6.211ms
-			SyncVS.PostprocessSyncProject 3.966ms
-			BuilderAssetPostprocessor.OnPostprocessAllAssets 3.004ms
-			AssetChangedListener.OnPostprocessAllAssets 2.177ms
-			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.838ms
-			SpriteSlicePostprocessor.OnPostprocessAllAssets 0.830ms
-			SpeedTree9Postprocessor.OnPostprocessAllAssets 0.746ms
-			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 0.687ms
-			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 0.526ms
-			EditModeScopePostprocessor.OnPostprocessAllAssets 0.336ms
-			MaterialPostprocessor.OnPostprocessAllAssets 0.286ms
-			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.254ms
-			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.240ms
-			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.231ms
-			SpriteEditorTexturePostprocessor.OnPostprocessAllAssets 0.192ms
-			PostProcessor.OnPostprocessAllAssets 0.182ms
-			AudioMixerPostprocessor.OnPostprocessAllAssets 0.139ms
-			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.136ms
-			TextAssetPostProcessor.OnPostprocessAllAssets 0.128ms
+		MonoPostProcessAllAssets: 104.907ms
+			AssetPostprocessor.OnPostprocessAllAssets 68.901ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 8.369ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 5.932ms
+			SyncVS.PostprocessSyncProject 3.823ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 2.888ms
+			AssetChangedListener.OnPostprocessAllAssets 2.237ms
+			SpriteSlicePostprocessor.OnPostprocessAllAssets 0.986ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.924ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 0.789ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 0.672ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 0.532ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 0.347ms
+			MaterialPostprocessor.OnPostprocessAllAssets 0.297ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.250ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.224ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.220ms
+			SpriteEditorTexturePostprocessor.OnPostprocessAllAssets 0.204ms
+			PostProcessor.OnPostprocessAllAssets 0.179ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 0.143ms
+			SpriteShapeAssetPostProcessor.OnPostprocessAllAssets 0.134ms
 			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.124ms
-			SpriteShapeAssetPostProcessor.OnPostprocessAllAssets 0.117ms
-			AssetEvents.OnPostprocessAllAssets 0.108ms
-			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.104ms
-			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 0.091ms
-			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.090ms
-			AssetProcessor.OnPostprocessAllAssets 0.081ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.110ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.109ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.099ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 0.097ms
+			AssetEvents.OnPostprocessAllAssets 0.096ms
+			AssetProcessor.OnPostprocessAllAssets 0.088ms
+			SpriteLibraryAssetPostprocessor.OnPostprocessAllAssets 0.087ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.080ms
 			UVCSAssetPostprocessor.OnPostprocessAllAssets 0.071ms
-			SpriteLibraryAssetPostprocessor.OnPostprocessAllAssets 0.070ms
-			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.069ms
-			SpeedTreePostProcessor.OnPostprocessAllAssets 0.053ms
-			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.052ms
-	PostAssetChangesProfiler: 2.032ms
-	UnloadStreamsBegin: 1.794ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.066ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.066ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.054ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.053ms
+			PSDImportPostProcessor.OnPostprocessAllAssets 0.053ms
+			SamplePostprocessor.OnPostprocessAllAssets 0.053ms
+	PostAssetChangesProfiler: 1.770ms
+	UnloadStreamsBegin: 2.039ms
 	PersistCurrentRevisions: 0.098ms
-	GenerateScriptTypeHashes: 0.834ms
-	GenerateScriptTypeSerializationHashes: 1.549ms
-	Untracked: 560.567ms
+	GenerateScriptTypeHashes: 0.929ms
+	GenerateScriptTypeSerializationHashes: 1.925ms
+	Untracked: 534.708ms
 
 Application.AssetDatabase Initial Refresh End
 Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
 Launching external process: /Applications/Unity/Hub/Editor/6000.6.12f1/Unity.app/Contents/Helpers/UnityShaderCompiler
-Launched and connected shader compiler UnityShaderCompiler after 0.04 seconds
-Worker ready: AssetImportWorkerHW0 0
+Launched and connected shader compiler UnityShaderCompiler after 0.02 seconds
 Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
-Scanning for USB devices : 0.021ms
+Scanning for USB devices : 0.023ms
 Initializing Unity extensions:
-2026-12-11 09:11:04.698 Unity[2138:85218] NSEventModifierFlagFunction specified to -setKeyEquivalentModifierMask: for item <NSMenuItem: 0x787914e260 SDF, ke='Command-F12'>, but is only supported for system-provided menu items; will not be used
 [MODES] ModeService[none].Initialize
 [MODES] ModeService[none].LoadModes
 [MODES] Loading mode Default (0) for mode-current-id-CatchGame
-Unloading 28 Unused Serialized files (Serialized files now loaded: 0)
+2026-12-14 11:19:44.897 Unity[16597:583486] NSEventModifierFlagFunction specified to -setKeyEquivalentModifierMask: for item <NSMenuItem: 0x7cdea0aa80 SDF, ke='Command-F12'>, but is only supported for system-provided menu items; will not be used
+Unloading 32 Unused Serialized files (Serialized files now loaded: 0)
 Loaded scene 'Assets/Scenes/CatchGame.unity'
-	Deserialize:            1.697 ms
-	Integration:            9.602 ms
-	Integration of assets:  0.001 ms
-	Thread Wait Time:       0.006 ms
-	Total Operation Time:   11.306 ms
-Unloading 7597 unused Assets / (6.9 MB). Loaded Objects now: 8636.
-Memory consumption went from 289.4 MB to 282.5 MB.
-Total: 6.065542 ms (FindLiveObjects: 0.371334 ms CreateObjectMapping: 0.103667 ms MarkObjects: 4.486208 ms  DeleteObjects: 1.024583 ms)
+	Deserialize:            13.681 ms
+	Integration:            27.991 ms
+	Integration of assets:  1.125 ms
+	Thread Wait Time:       0.016 ms
+	Total Operation Time:   42.813 ms
+Unloading 7633 unused Assets / (3.6 MB). Loaded Objects now: 8743.
+Memory consumption went from 294.1 MB to 290.5 MB.
+Total: 6.351625 ms (FindLiveObjects: 0.397709 ms CreateObjectMapping: 0.127250 ms MarkObjects: 4.478791 ms  DeleteObjects: 1.271209 ms)
 
 [LAYOUT] About to load UserSettings/Layouts/default-6000.dwlt, keepMainWindow=False
+Worker ready: AssetImportWorkerHW0 0
 [LAYOUT] About to save layout /Users/mahesh/CatchGame/UserSettings/Layouts/default-6000.dwlt
 [LAYOUT] About to save layout /Users/mahesh/Library/Preferences/Unity/Editor-5.x/Layouts/current/default-6000.dwlt
 [MODES] ModeService[default].InitializeCurrentMode
 [MODES] ModeService[default].RaiseModeChanged(default, default)
+2026-12-14 11:19:45.397 Unity[16597:583486] NSEventModifierFlagFunction specified to -setKeyEquivalentModifierMask: for item <NSMenuItem: 0x7cdea09900 SDF, ke='Command-F12'>, but is only supported for system-provided menu items; will not be used
 This project uses Input Manager, which is marked for deprecation. To manage input in your project, use the <a href="https://docs.unity3d.com/Packages/com.unity.inputsystem@latest">Input System package</a> instead.
-2026-12-11 09:11:05.117 Unity[2138:85218] NSEventModifierFlagFunction specified to -setKeyEquivalentModifierMask: for item <NSMenuItem: 0x78791457c0 SDF, ke='Command-F12'>, but is only supported for system-provided menu items; will not be used
-[Project] Loading completed in 14.673 seconds
-	Project init time: 				14.101 seconds
+[Project] Loading completed in 4.919 seconds
+	Project init time: 				4.198 seconds
 		Template init time: 		0.000 seconds
-		Package Manager init time: 		0.041 seconds
-		Asset Database init time: 		0.168 seconds
-		Global illumination init time: 	0.001 seconds
-		Assemblies load time: 			0.824 seconds
-		Unity extensions init time: 	0.010 seconds
-		Asset Database refresh time: 	2.872 seconds
-	Scene opening time: 			0.443 seconds
-##utp:{"type":"ProjectInfo","version":2,"phase":"Immediate","time":1796960465131,"processId":2138,"projectLoad":14.672567500000001,"projectInit":14.100934916,"templateInit":0.0,"packageManagerInit":0.04099,"assetDatabaseInit":0.16779475,"globalIlluminationInit":0.000691375,"assembliesLoad":0.823919083,"unityExtensionsInit":0.00957275,"assetDatabaseRefresh":2.871706167,"sceneOpening":0.442790125}
-##utp:{"type":"EditorInfo","version":2,"phase":"Immediate","time":1796960465131,"processId":2138,"editorVersion":"6000.6.12f1 (ab2f669eaf9f)","branch":"6000.6/respin/6000.6.12f1-9a7125b7478e","buildType":"Release","platform":"OSX"}
+		Package Manager init time: 		0.081 seconds
+		Asset Database init time: 		0.220 seconds
+		Global illumination init time: 	0.000 seconds
+		Assemblies load time: 			0.816 seconds
+		Unity extensions init time: 	0.011 seconds
+		Asset Database refresh time: 	2.508 seconds
+	Scene opening time: 			0.525 seconds
+##utp:{"type":"ProjectInfo","version":2,"phase":"Immediate","time":1797227385411,"processId":16597,"projectLoad":4.919227708,"projectInit":4.197790208,"templateInit":0.0,"packageManagerInit":0.081131083,"assetDatabaseInit":0.220257708,"globalIlluminationInit":0.000416333,"assembliesLoad":0.816392834,"unityExtensionsInit":0.010646916,"assetDatabaseRefresh":2.507550458,"sceneOpening":0.524949208}
+##utp:{"type":"EditorInfo","version":2,"phase":"Immediate","time":1797227385411,"processId":16597,"editorVersion":"6000.6.12f1 (ab2f669eaf9f)","branch":"6000.6/respin/6000.6.12f1-9a7125b7478e","buildType":"Release","platform":"OSX"}
 Subscribe to USB device events
-2026-12-11 09:11:06.297 Unity[2138:85218] NSEventModifierFlagFunction specified to -setKeyEquivalentModifierMask: for item <NSMenuItem: 0x7879154460 SDF, ke='Command-F12'>, but is only supported for system-provided menu items; will not be used
-2026-12-11 09:11:06.299 Unity[2138:85218] NSEventModifierFlagFunction specified to -setKeyEquivalentModifierMask: for item <NSMenuItem: 0x7879141e00 SDF, ke='Command-F12'>, but is only supported for system-provided menu items; will not be used
-2026-12-11 09:11:06.684 Unity[2138:85218] NSEventModifierFlagFunction specified to -setKeyEquivalentModifierMask: for item <NSMenuItem: 0x7879143f20 SDF, ke='Command-F12'>, but is only supported for system-provided menu items; will not be used
+2026-12-14 11:19:47.014 Unity[16597:583486] NSEventModifierFlagFunction specified to -setKeyEquivalentModifierMask: for item <NSMenuItem: 0x7cdd596a80 SDF, ke='Command-F12'>, but is only supported for system-provided menu items; will not be used
+2026-12-14 11:19:47.017 Unity[16597:583486] NSEventModifierFlagFunction specified to -setKeyEquivalentModifierMask: for item <NSMenuItem: 0x7cdd5941e0 SDF, ke='Command-F12'>, but is only supported for system-provided menu items; will not be used
+2026-12-14 11:19:47.378 Unity[16597:583486] NSEventModifierFlagFunction specified to -setKeyEquivalentModifierMask: for item <NSMenuItem: 0x7cdd595720 SDF, ke='Command-F12'>, but is only supported for system-provided menu items; will not be used
 Start Indexing on Editor startup
 [Indexing] Starting Initial Indexing for Assets
-Created GICache directory at /Users/mahesh/Library/Caches/com.unity3d.UnityEditor/GiCache. Took: 0.006s, timestamps: [14.682 - 14.688]
-[Licensing::Client] Successfully resolved entitlement details
+Created GICache directory at /Users/mahesh/Library/Caches/com.unity3d.UnityEditor/GiCache. Took: 0.008s, timestamps: [4.952 - 4.961]
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Client] Successfully updated the access token
-[Licensing::Module] Successfully updated access token: "zwKeWaN4"... (expires: 2026-12-11T05:40:43Z)
+[Licensing::Module] Successfully updated access token: "NFN7pte4"... (expires: 2026-12-14T07:32:01Z)
+[Licensing::Client] Successfully resolved entitlement details
 Starting new worker id: 1 with log in /Users/mahesh/CatchGame/Logs/AssetImportWorkerHW1.log
-[Worker0] Imported GUID: 0effe061c71064063875331787e2d1b4 - Path: Assets/Script/FallingObject.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'bcdeb2cac534bbaa88fc5702f20d67f2') in 0.047029 seconds
-[Worker0] Imported GUID: 89a4f371357e046f9828e0a85fbc051c - Path: Assets/Scenes/CatchGame.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'ffcc41b6d6845b5c2c025bf3eb78c422') in 0.010555125 seconds
+[Worker0] Imported GUID: 0effe061c71064063875331787e2d1b4 - Path: Assets/Script/FallingObject.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '016abb93c7926f88f5fa598e20287d96') in 0.048352458 seconds
+[Worker0] Imported GUID: 744e85da0b7e246ab81e64d685b1795c - Path: Assets/Script/ObjectSpawner.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'ff4a0eba7d085bdc10385521a43be9af') in 0.009346042 seconds
+[Worker0] Imported GUID: 89a4f371357e046f9828e0a85fbc051c - Path: Assets/Scenes/CatchGame.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '32360902d4fb3a6b0e55594b54b28df0') in 0.009880083 seconds
+[Worker0] Imported GUID: d0f917ac63a174b098197ef643d9231f - Path: Assets/Script/PlayerController.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'aff45f40fc1d3e1421e9950e5ca3fd8f') in 0.008883125 seconds
 Worker ready: AssetImportWorkerHW1 1
 UPID Received '853b9ff2-81e0-40da-87ed-1f26affb0bfe'.
 [Licensing::Client] Successfully resolved entitlement details
-Thread 0x7526187000 may have been prematurely finalized
-SpriteAtlasPacking completed in 0.002514 sec
+Thread 0x7527907000 may have been prematurely finalized
+SpriteAtlasPacking completed in 0.002641 sec
 Entering Playmode with Reload Domain disabled.
 If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
 Loaded scene 'Temp/__Backupscenes/0.backup'
-	Deserialize:            0.397 ms
-	Integration:            169.077 ms
+	Deserialize:            0.758 ms
+	Integration:            163.781 ms
 	Integration of assets:  0.001 ms
 	Thread Wait Time:       0.005 ms
-	Total Operation Time:   169.480 ms
-Thread 0x752385b000 may have been prematurely finalized
-Unloading 63 Unused Serialized files (Serialized files now loaded: 0)
-Loaded scene 'Temp/__Backupscenes/0.backup'
-	Deserialize:            0.897 ms
-	Integration:            18.859 ms
-	Integration of assets:  0.002 ms
-	Thread Wait Time:       0.019 ms
-	Total Operation Time:   19.778 ms
-Unloading 56 unused Assets / (16.3 MB). Loaded Objects now: 9799.
-Memory consumption went from 353.9 MB to 337.7 MB.
-Total: 22.825458 ms (FindLiveObjects: 0.491750 ms CreateObjectMapping: 0.124791 ms MarkObjects: 20.543667 ms  DeleteObjects: 1.569625 ms)
+	Total Operation Time:   164.545 ms
+ObjectSpawner initialized
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ObjectSpawner:Start () (at Assets/Script/ObjectSpawner.cs:12)
 
-Thread 0x16dcab000 may have been prematurely finalized
-SpriteAtlasPacking completed in 0.002166 sec
+(Filename: Assets/Script/ObjectSpawner.cs Line: 12)
+
+TrimDiskCacheJob: Current cache size 0mb
+Asset Pipeline Refresh (id=f30989aa2f85d45878b862335421a45d): Total: 0.184 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Thread 0x16df03000 may have been prematurely finalized
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            0.613 ms
+	Integration:            10.764 ms
+	Integration of assets:  0.001 ms
+	Thread Wait Time:       0.006 ms
+	Total Operation Time:   11.383 ms
+Unloading 12 unused Assets / (180.9 KB). Loaded Objects now: 9881.
+Memory consumption went from 329.4 MB to 329.2 MB.
+Total: 19.109750 ms (FindLiveObjects: 0.282209 ms CreateObjectMapping: 0.071291 ms MarkObjects: 18.527417 ms  DeleteObjects: 0.134250 ms)
+
+[Licensing::Client] Successfully resolved entitlement details
+Asset Pipeline Refresh (id=4aa78c94a49d4470eac8b8fa66128c0c): Total: 0.094 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=e41f9e592d0b646b0a09b24bad4f1eb7): Total: 0.076 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=c40e4a7c7a1cd4ad99ca8e93d1040e0b): Total: 0.089 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+[Licensing::Client] Successfully resolved entitlement details
+Asset Pipeline Refresh (id=92a3485515c934772ba8b2226a942770): Total: 0.092 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=bc414216678564c728d80ab047d3c917): Total: 0.075 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+2026-12-14 12:50:04.488 Unity[16597:583486] NSEventModifierFlagFunction specified to -setKeyEquivalentModifierMask: for item <NSMenuItem: 0x7ce4d9ea80 SDF, ke='Command-F12'>, but is only supported for system-provided menu items; will not be used
+Asset Pipeline Refresh (id=56dc819878abc46fd8c8edc1945cf93e): Total: 0.078 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=0f5ffe9ca9a874ecba9bf83b166bfcef): Total: 0.050 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=46e2bdc94dfd34d009b6d136f467946f): Total: 0.085 seconds - Initiated by RefreshV2(ForceSynchronousImport)
+2026-12-14 12:50:17.433 Unity[16597:583486] NSEventModifierFlagFunction specified to -setKeyEquivalentModifierMask: for item <NSMenuItem: 0x7cde98ed00 SDF, ke='Command-F12'>, but is only supported for system-provided menu items; will not be used
+2026-12-14 12:50:24.458 Unity[16597:583486] NSEventModifierFlagFunction specified to -setKeyEquivalentModifierMask: for item <NSMenuItem: 0x7cdea1cf00 SDF, ke='Command-F12'>, but is only supported for system-provided menu items; will not be used
+Importing 'GUID: 13fa570f1d5054c96b286d2a39f74591 - Path: Assets/Prefab/Falling Object.prefab' with importer (PrefabImporter)
+Imported 'GUID: 13fa570f1d5054c96b286d2a39f74591' -> (Import Result ID: 'b3660ef44688ac03109e8ab1dd8018b1') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=fe751b5f8c0e4c4bd4fc5c374e4c46fe DependenciesID=addffe890ad24a9fdcf024f68f0d1632 StaticDependenciesID=3b49975ad3f410b219b00cc0e08be35d 
+Asset Pipeline Refresh (id=1163dbc064971417db65caeca8441620): Total: 0.029 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Worker0] Imported GUID: 13fa570f1d5054c96b286d2a39f74591 - Path: Assets/Prefab/Falling Object.prefab - Importer: PreviewImporter -> (ImportResultId: '5c18136ca44ce53e3c45714bb7e94c4e') in 0.1269935 seconds
+[Worker0] Imported GUID: 13fa570f1d5054c96b286d2a39f74591 - Path: Assets/Prefab/Falling Object.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'ad39a539ff87619a630aa24f2d42c2d3') in 0.027150416 seconds
+[Licensing::Client] Successfully updated the access token
+[Licensing::Module] Successfully updated access token: "hnACz2uZ"... (expires: 2026-12-14T09:31:44Z)
+UPID Received '853b9ff2-81e0-40da-87ed-1f26affb0bfe'.
+[Licensing::Client] Successfully resolved entitlement details
+Asset Pipeline Refresh (id=622afd6e84fd2485eabe67f68cc3855e): Total: 0.103 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+2026-12-14 13:03:13.812 Unity[16597:583486] NSEventModifierFlagFunction specified to -setKeyEquivalentModifierMask: for item <NSMenuItem: 0x7cde9fb840 SDF, ke='Command-F12'>, but is only supported for system-provided menu items; will not be used
+Asset Pipeline Refresh (id=f7bb9d670b3ca4d88a5e45f7b2dc5c25): Total: 0.095 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+2026-12-14 13:05:52.490 Unity[16597:583486] NSEventModifierFlagFunction specified to -setKeyEquivalentModifierMask: for item <NSMenuItem: 0x7cdea1f5c0 SDF, ke='Command-F12'>, but is only supported for system-provided menu items; will not be used
+[Worker0] Imported GUID: 0effe061c71064063875331787e2d1b4 - Path: Assets/Script/FallingObject.cs - Importer: PreviewImporter -> (ImportResultId: '311ef2813addae4329e319e8db9ee1c3') in 0.00824275 seconds
+[Licensing::Client] Successfully resolved entitlement details
+Asset Pipeline Refresh (id=695b01f154e024fb0807fe6d45df87d2): Total: 0.095 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=79ffba388ecc4478a8345d9a81f18abf): Total: 0.082 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=52c4ad5f47d02458ca80587b50ea6b22): Total: 0.075 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=127937ba8e52543c49b5ffa0132d9fb0): Total: 0.078 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+[Licensing::Client] Successfully resolved entitlement details
+Asset Pipeline Refresh (id=8fcb458ac4b6545f48cd6235da55fd57): Total: 0.087 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=b074f9f2bc174466fac985264c78595e): Total: 0.091 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=3a0624a6292c44964ba8fb8b14d283d9): Total: 0.078 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=a925a15c5949844549e5ec9db4acc7f6): Total: 0.078 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=cd0f8adede71d43cc8f25dc052b71ec9): Total: 0.097 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=e074d3a32b1c7473dbbecc9e0d64adc0): Total: 0.075 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Thread 0x7502073000 may have been prematurely finalized
+SpriteAtlasPacking completed in 0.003588 sec
 Entering Playmode with Reload Domain disabled.
 If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
 Loaded scene 'Temp/__Backupscenes/0.backup'
-	Deserialize:            0.112 ms
-	Integration:            12.353 ms
+	Deserialize:            0.394 ms
+	Integration:            16.084 ms
 	Integration of assets:  0.001 ms
 	Thread Wait Time:       0.004 ms
-	Total Operation Time:   12.469 ms
-TrimDiskCacheJob: Current cache size 0mb
-Asset Pipeline Refresh (id=84b135d75c47c45d3bff4b59c85d8629): Total: 0.205 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
-Asset Pipeline Refresh (id=4138fac61074342c1853e161f422f704): Total: 0.086 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
-Asset Pipeline Refresh (id=1227e98d594cb4c62b05ac1211883a6e): Total: 0.089 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
-2026-12-11 09:33:41.297 Unity[2138:85218] NSEventModifierFlagFunction specified to -setKeyEquivalentModifierMask: for item <NSMenuItem: 0x7879141400 SDF, ke='Command-F12'>, but is only supported for system-provided menu items; will not be used
-2026-12-11 09:33:43.643 Unity[2138:85218] NSEventModifierFlagFunction specified to -setKeyEquivalentModifierMask: for item <NSMenuItem: 0x7879141f40 SDF, ke='Command-F12'>, but is only supported for system-provided menu items; will not be used
-Asset Pipeline Refresh (id=9060af90e601649e38a94fc662c9ddcb): Total: 0.096 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
-Thread 0x7501f27000 may have been prematurely finalized
+	Total Operation Time:   16.483 ms
+ObjectSpawner initialized
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ObjectSpawner:Start () (at Assets/Script/ObjectSpawner.cs:12)
+
+(Filename: Assets/Script/ObjectSpawner.cs Line: 12)
+
+Player script is working!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogWarning (object)
+ObjectSpawner:Update () (at Assets/Script/ObjectSpawner.cs:21)
+
+(Filename: Assets/Script/ObjectSpawner.cs Line: 21)
+
+Player script is working!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogWarning (object)
+ObjectSpawner:Update () (at Assets/Script/ObjectSpawner.cs:21)
+
+(Filename: Assets/Script/ObjectSpawner.cs Line: 21)
+
+Player script is working!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogWarning (object)
+ObjectSpawner:Update () (at Assets/Script/ObjectSpawner.cs:21)
+
+(Filename: Assets/Script/ObjectSpawner.cs Line: 21)
+
+Player script is working!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogWarning (object)
+ObjectSpawner:Update () (at Assets/Script/ObjectSpawner.cs:21)
+
+(Filename: Assets/Script/ObjectSpawner.cs Line: 21)
+
+Player script is working!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogWarning (object)
+ObjectSpawner:Update () (at Assets/Script/ObjectSpawner.cs:21)
+
+(Filename: Assets/Script/ObjectSpawner.cs Line: 21)
+
+Player script is working!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogWarning (object)
+ObjectSpawner:Update () (at Assets/Script/ObjectSpawner.cs:21)
+
+(Filename: Assets/Script/ObjectSpawner.cs Line: 21)
+
+Player script is working!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogWarning (object)
+ObjectSpawner:Update () (at Assets/Script/ObjectSpawner.cs:21)
+
+(Filename: Assets/Script/ObjectSpawner.cs Line: 21)
+
+Player script is working!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogWarning (object)
+ObjectSpawner:Update () (at Assets/Script/ObjectSpawner.cs:21)
+
+(Filename: Assets/Script/ObjectSpawner.cs Line: 21)
+
+Player script is working!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogWarning (object)
+ObjectSpawner:Update () (at Assets/Script/ObjectSpawner.cs:21)
+
+(Filename: Assets/Script/ObjectSpawner.cs Line: 21)
+
+Player script is working!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogWarning (object)
+ObjectSpawner:Update () (at Assets/Script/ObjectSpawner.cs:21)
+
+(Filename: Assets/Script/ObjectSpawner.cs Line: 21)
+
+Player script is working!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogWarning (object)
+ObjectSpawner:Update () (at Assets/Script/ObjectSpawner.cs:21)
+
+(Filename: Assets/Script/ObjectSpawner.cs Line: 21)
+
+Player script is working!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogWarning (object)
+ObjectSpawner:Update () (at Assets/Script/ObjectSpawner.cs:21)
+
+(Filename: Assets/Script/ObjectSpawner.cs Line: 21)
+
+Player script is working!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogWarning (object)
+ObjectSpawner:Update () (at Assets/Script/ObjectSpawner.cs:21)
+
+(Filename: Assets/Script/ObjectSpawner.cs Line: 21)
+
+Player script is working!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogWarning (object)
+ObjectSpawner:Update () (at Assets/Script/ObjectSpawner.cs:21)
+
+(Filename: Assets/Script/ObjectSpawner.cs Line: 21)
+
+Player script is working!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogWarning (object)
+ObjectSpawner:Update () (at Assets/Script/ObjectSpawner.cs:21)
+
+(Filename: Assets/Script/ObjectSpawner.cs Line: 21)
+
+Player script is working!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogWarning (object)
+ObjectSpawner:Update () (at Assets/Script/ObjectSpawner.cs:21)
+
+(Filename: Assets/Script/ObjectSpawner.cs Line: 21)
+
+Player script is working!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogWarning (object)
+ObjectSpawner:Update () (at Assets/Script/ObjectSpawner.cs:21)
+
+(Filename: Assets/Script/ObjectSpawner.cs Line: 21)
+
+Player script is working!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogWarning (object)
+ObjectSpawner:Update () (at Assets/Script/ObjectSpawner.cs:21)
+
+(Filename: Assets/Script/ObjectSpawner.cs Line: 21)
+
+Player script is working!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogWarning (object)
+ObjectSpawner:Update () (at Assets/Script/ObjectSpawner.cs:21)
+
+(Filename: Assets/Script/ObjectSpawner.cs Line: 21)
+
+Asset Pipeline Refresh (id=1febc47afa134418282fd6b318d3dec2): Total: 0.080 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Thread 0x75255ab000 may have been prematurely finalized
 Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
 Loaded scene 'Temp/__Backupscenes/0.backup'
-	Deserialize:            0.147 ms
-	Integration:            10.010 ms
+	Deserialize:            0.259 ms
+	Integration:            11.048 ms
 	Integration of assets:  0.001 ms
-	Thread Wait Time:       0.007 ms
-	Total Operation Time:   10.165 ms
-Unloading 0 unused Assets / (187.1 KB). Loaded Objects now: 9824.
-Memory consumption went from 325.4 MB to 325.3 MB.
-Total: 18.618250 ms (FindLiveObjects: 0.272250 ms CreateObjectMapping: 0.072875 ms MarkObjects: 18.187000 ms  DeleteObjects: 0.008209 ms)
+	Thread Wait Time:       0.008 ms
+	Total Operation Time:   11.315 ms
+Unloading 67 unused Assets / (16.6 MB). Loaded Objects now: 9993.
+Memory consumption went from 348.9 MB to 332.2 MB.
+Total: 23.482208 ms (FindLiveObjects: 0.276125 ms CreateObjectMapping: 0.071250 ms MarkObjects: 20.415041 ms  DeleteObjects: 2.642458 ms)
 
 [Licensing::Client] Successfully resolved entitlement details
-2026-12-11 09:34:49.491 Unity[2138:85218] NSEventModifierFlagFunction specified to -setKeyEquivalentModifierMask: for item <NSMenuItem: 0x7879140460 SDF, ke='Command-F12'>, but is only supported for system-provided menu items; will not be used
-2026-12-11 09:34:51.758 Unity[2138:85218] NSEventModifierFlagFunction specified to -setKeyEquivalentModifierMask: for item <NSMenuItem: 0x78790cc820 SDF, ke='Command-F12'>, but is only supported for system-provided menu items; will not be used
-Asset Pipeline Refresh (id=535592ca9325849ebb41dfc90259e7c1): Total: 0.096 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-2026-12-11 09:35:21.003 Unity[2138:85218] NSEventModifierFlagFunction specified to -setKeyEquivalentModifierMask: for item <NSMenuItem: 0x78790d1ea0 SDF, ke='Command-F12'>, but is only supported for system-provided menu items; will not be used
-[Worker0] Imported GUID: 744e85da0b7e246ab81e64d685b1795c - Path: Assets/Script/ObjectSpawner.cs - Importer: PreviewImporter -> (ImportResultId: '8cdecae5f1c131b41027afdc5d22f79d') in 0.008418208 seconds
-Asset Pipeline Refresh (id=991b7a3187ebb4a598256f30b6fa361a): Total: 0.097 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Asset Pipeline Refresh (id=c499479d141af42ea97ff93ac0e2e5e0): Total: 0.109 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-2026-12-11 09:37:57.770 Unity[2138:85218] NSEventModifierFlagFunction specified to -setKeyEquivalentModifierMask: for item <NSMenuItem: 0x78790d3c00 SDF, ke='Command-F12'>, but is only supported for system-provided menu items; will not be used
-Asset Pipeline Refresh (id=5f55ddd99bf9a4da9806a8a401e80edc): Total: 0.123 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Asset Pipeline Refresh (id=b0d6676eda7fa4ef99fa1cd26c52e4a8): Total: 0.084 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Asset Pipeline Refresh (id=45b6663b928264f7cb48a8b60700065a): Total: 0.085 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
-[Licensing::Client] Successfully resolved entitlement details
-Starting: /Applications/Unity/Hub/Editor/6000.6.12f1/Unity.app/Contents/Resources/BuildPipeline/bee_backend --ipc --defer-dag-verification --dagfile="Library/Bee/200b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
-WorkingDir: /Users/mahesh/CatchGame
-ExitCode: 0 Duration: 1s287ms
-[ 871/1167  0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
-[1163/1167  1s] Csc Library/Bee/artifacts/200b0aE.dag/Assembly-CSharp.dll (+2 others)
-[1164/1167  0s] ILPostProcess Library/Bee/artifacts/200b0aE.dag/post-processed/Assembly-CSharp.dll (+pdb)
-Processing assembly Library/Bee/artifacts/200b0aE.dag/Assembly-CSharp.dll, with 145 defines and 377 references
-processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
-1 processor(s) skipped this assembly
-running Unity.Jobs.CodeGen.JobsILPostProcessor
-[1165/1167  0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.dll
-[1166/1167  0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.pdb
-*** Tundra build success (1.27 seconds), 5 items updated, 1167 evaluated
-Total cache size 113809824
-Total cache size after purge 113809824, took 00:00:00.0690682
-Reloading assemblies after forced synchronous recompile.
-Begin MonoManager ReloadAssembly
-2026-12-11 09:39:30.340 Unity[2138:85218] NSEventModifierFlagFunction specified to -setKeyEquivalentModifierMask: for item <NSMenuItem: 0x78790d26c0 SDF, ke='Command-F12'>, but is only supported for system-provided menu items; will not be used
-Thread 0x7501c17000 may have been prematurely finalized
-<CFData 0x7889f41900 [0x1fec74fc8]>{length = 6, capacity = 6, bytes = 0x804715ecc1b3}
-Native extension for OSXStandalone target not found
-Native extension for WebGL target not found
-[MODES] ModeService[none].Initialize
-[MODES] ModeService[none].LoadModes
-2026-12-11 09:39:31.446 Unity[2138:85218] NSEventModifierFlagFunction specified to -setKeyEquivalentModifierMask: for item <NSMenuItem: 0x7879138780 SDF, ke='Command-F12'>, but is only supported for system-provided menu items; will not be used
-ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
-Scripting: successfully reloaded assembly
-- Finished resetting the current domain, in  0.911 seconds
-Domain Reload Profiling: 1470ms
-	BeginReloadAssembly (336ms)
-		DisableScriptedObjects (34ms)
-		CreateAndSetChildDomain (178ms)
-	RebuildCommonClasses (5ms)
-	RebuildNativeTypeToScriptingClass (7ms)
-	initialDomainReloadingComplete (21ms)
-	LoadAllAssembliesAndSetupDomain (189ms)
-		LoadAssemblies (76ms)
-		TypeCache.Refresh (10ms)
-		AnalyzeDomain (85ms)
-			BuildScriptInfoCaches (74ms)
-			ResolveRequiredComponents (9ms)
-	FinalizeReload (911ms)
-		SetupLoadedEditorAssemblies (0ms)
-			BeforeProcessingInitializeOnLoad (183ms)
-			ProcessInitializeOnLoadAttributes (175ms)
-			ProcessInitializeOnLoadMethodAttributes (65ms)
-		AwakeInstancesAfterBackupRestoration (254ms)
-
-Asset Pipeline Refresh (id=dac287570db6b484291cc9b75909db2d): Total: 3.560 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-	(Values over 0.05ms)
-	Summary:
-		Imports: total=0 (actual=0, local cache=0, cache server=0)
-		Asset DB Process Time: managed=0 ms, native=1458 ms
-		Asset DB Callback time: managed=27 ms, native=5 ms
-		Scripting: domain reloads=1, domain reload time=587 ms, compile time=1 ms, other=0 ms
-		Project Asset Count: scripts=1690, non-scripts=3309
-		Asset File Changes: new=0, changed=1, moved=0, deleted=0
-		Scan Filter Count: 1
-	InvokePackagesCallback: 0.454ms
-	ApplyChangesToAssetFolders: 0.115ms
-	Scan: 289.505ms
-	Collect global state as custom dependencies: 2.528ms
-	ProcessAssetsWithTransientArtifactChanges: 2.820ms
-	CategorizeAssets: 131.805ms
-	CompileScripts: 0.834ms
-	ImportOutOfDateAssets: 919.520ms (915.515ms without children)
-		CollectScriptTypesHashes: 1.812ms
-		ReloadNativeAssets: 2.641ms
-		UnloadImportedAssets: 0.681ms
-		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.410ms
-		ImportSchedulerStart: 0.258ms
-	PostProcessAllAssets: 28.340ms
-		PostProcessCallbackCreateDeferredMaterials 0.271ms
-		XRBuildSystem.XRAssetImported 0.077ms
-		MonoPostProcessAllAssets: 27.148ms
-			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 6.167ms
-			BuilderAssetPostprocessor.OnPostprocessAllAssets 2.934ms
-			SyncVS.PostprocessSyncProject 2.836ms
-			AssetChangedListener.OnPostprocessAllAssets 2.196ms
-			AssetPostprocessor.OnPostprocessAllAssets 1.528ms
-			SpriteSlicePostprocessor.OnPostprocessAllAssets 0.844ms
-			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 0.693ms
-			SpeedTree9Postprocessor.OnPostprocessAllAssets 0.671ms
-			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.537ms
-			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 0.463ms
-			EditModeScopePostprocessor.OnPostprocessAllAssets 0.349ms
-			MaterialPostprocessor.OnPostprocessAllAssets 0.293ms
-			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.292ms
-			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.245ms
-			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.219ms
-			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.212ms
-			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.205ms
-			SpriteEditorTexturePostprocessor.OnPostprocessAllAssets 0.193ms
-			SpriteShapeAssetPostProcessor.OnPostprocessAllAssets 0.148ms
-			AudioMixerPostprocessor.OnPostprocessAllAssets 0.132ms
-			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.129ms
-			TextAssetPostProcessor.OnPostprocessAllAssets 0.119ms
-			PostProcessor.OnPostprocessAllAssets 0.101ms
-			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 0.095ms
-			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.094ms
-			AssetEvents.OnPostprocessAllAssets 0.082ms
-			StyleCatalogPostProcessor.OnPostprocessAllAssets 0.078ms
-			UVCSAssetPostprocessor.OnPostprocessAllAssets 0.072ms
-			SpriteLibraryAssetPostprocessor.OnPostprocessAllAssets 0.070ms
-			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.065ms
-			SpeedTreePostProcessor.OnPostprocessAllAssets 0.053ms
-	PostAssetChangesProfiler: 3.798ms
-	PersistCurrentRevisions: 0.099ms
-	GenerateScriptTypeHashes: 1.832ms
-	GenerateScriptTypeSerializationHashes: 3.462ms
-	Untracked: 608.406ms
-
-[Licensing::Client] Successfully resolved entitlement details
-2026-12-11 09:39:33.011 Unity[2138:85218] NSEventModifierFlagFunction specified to -setKeyEquivalentModifierMask: for item <NSMenuItem: 0x7879139180 SDF, ke='Command-F12'>, but is only supported for system-provided menu items; will not be used
-2026-12-11 09:39:33.014 Unity[2138:85218] NSEventModifierFlagFunction specified to -setKeyEquivalentModifierMask: for item <NSMenuItem: 0x787fa2c320 SDF, ke='Command-F12'>, but is only supported for system-provided menu items; will not be used
-[Licensing::Client] Successfully resolved entitlement details
-2026-12-11 09:39:33.110 Unity[2138:85218] NSEventModifierFlagFunction specified to -setKeyEquivalentModifierMask: for item <NSMenuItem: 0x787914c960 SDF, ke='Command-F12'>, but is only supported for system-provided menu items; will not be used
-[Licensing::Client] Successfully resolved entitlement details
-[Worker0] Imported GUID: 744e85da0b7e246ab81e64d685b1795c - Path: Assets/Script/ObjectSpawner.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'fb709ec205f478b018db31e68d5c448a') in 0.046223667 seconds
-2026-12-11 09:39:52.406 Unity[2138:85218] NSEventModifierFlagFunction specified to -setKeyEquivalentModifierMask: for item <NSMenuItem: 0x78791632a0 SDF, ke='Command-F12'>, but is only supported for system-provided menu items; will not be used
-2026-12-11 09:40:04.938 Unity[2138:85218] NSEventModifierFlagFunction specified to -setKeyEquivalentModifierMask: for item <NSMenuItem: 0x787913bc00 SDF, ke='Command-F12'>, but is only supported for system-provided menu items; will not be used
-Importing 'GUID: 53eba10ff628f4f77be687489e69f012 - Path: Assets/Prefab' with importer (DefaultImporter)
-Imported 'GUID: 53eba10ff628f4f77be687489e69f012' -> (Import Result ID: '88cf085edd2d14b68b11104f10576523') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=4b9232ad81d8fc34b14ac347384631e4 DependenciesID=eca6aec4e35e7a4ae134514ada603f9e StaticDependenciesID=b100e880b39b51b46d7cadf5e5c3b3ea 
-Refreshing native plugins compatible for Editor in 2.05 ms, found 3 plugins.
-Asset Pipeline Refresh (id=9dee9931f07954b26ae520757a2982b7): Total: 0.033 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
-[Worker0] Imported GUID: 53eba10ff628f4f77be687489e69f012 - Path: Assets/Prefab - Importer: PreviewImporter -> (ImportResultId: '131b872272511b04de69f955e1fa8414') in 0.007671042 seconds
-[Worker0] Imported GUID: 53eba10ff628f4f77be687489e69f012 - Path: Assets/Prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'd12d1bddcb3d018d822a9aebd47437d9') in 0.008964125 seconds
-2026-12-11 09:40:07.107 Unity[2138:85218] NSEventModifierFlagFunction specified to -setKeyEquivalentModifierMask: for item <NSMenuItem: 0x78790ccb40 SDF, ke='Command-F12'>, but is only supported for system-provided menu items; will not be used
-2026-12-11 09:40:19.430 Unity[2138:85218] NSEventModifierFlagFunction specified to -setKeyEquivalentModifierMask: for item <NSMenuItem: 0x7879138280 SDF, ke='Command-F12'>, but is only supported for system-provided menu items; will not be used
-Importing 'GUID: b80adbd0689c1497bb5595aa88c7ff8a - Path: Assets/ObjectSpawner.prefab' with importer (PrefabImporter)
-Imported 'GUID: b80adbd0689c1497bb5595aa88c7ff8a' -> (Import Result ID: '54031226d60fc1b01c130886425a900a') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=65eec68bca092cb5d5dea6b72c99002a DependenciesID=f2f8c43c075851b96111b8b234a8812f StaticDependenciesID=129a47eab09e060f8fb9fd50403688bf 
-Asset Pipeline Refresh (id=eca0d9c854f46459db1694ac6e9de8db): Total: 0.036 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
-[Worker0] Imported GUID: b80adbd0689c1497bb5595aa88c7ff8a - Path: Assets/ObjectSpawner.prefab - Importer: PreviewImporter -> (ImportResultId: 'e58cab10b056465c12970dc69b8a6a65') in 0.018928625 seconds
-[Worker0] Imported GUID: b80adbd0689c1497bb5595aa88c7ff8a - Path: Assets/ObjectSpawner.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '596294406e2206d57b4faea36919c99c') in 0.01830925 seconds
-Asset Pipeline Refresh (id=925fa0e399d63457ea7f7fc919a4e99d): Total: 0.030 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
-Asset Pipeline Refresh (id=637b77bc078d146f48b0bba1c75c25eb): Total: 0.000 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
-[Worker0] Imported GUID: b80adbd0689c1497bb5595aa88c7ff8a - Path: Assets/Script/ObjectSpawner.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '3c75274f00dafa27259a9a6ac1b3cdd5') in 0.008991416 seconds
-2026-12-11 09:40:24.123 Unity[2138:85218] NSEventModifierFlagFunction specified to -setKeyEquivalentModifierMask: for item <NSMenuItem: 0x78790cfe80 SDF, ke='Command-F12'>, but is only supported for system-provided menu items; will not be used
-2026-12-11 09:40:24.205 Unity[2138:85218] NSEventModifierFlagFunction specified to -setKeyEquivalentModifierMask: for item <NSMenuItem: 0x787913ada0 SDF, ke='Command-F12'>, but is only supported for system-provided menu items; will not be used
-2026-12-11 09:40:26.110 Unity[2138:85218] NSEventModifierFlagFunction specified to -setKeyEquivalentModifierMask: for item <NSMenuItem: 0x7879138aa0 SDF, ke='Command-F12'>, but is only supported for system-provided menu items; will not be used
-Asset Pipeline Refresh (id=3cf3fcbfc3f5f44ff88e98b9137763f9): Total: 0.038 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
-Asset Pipeline Refresh (id=899e6d18a59d74ce5830d977fb899ece): Total: 0.108 seconds - Initiated by RefreshV2(ForceSynchronousImport)
-Asset Pipeline Refresh (id=e4341dc8d1e134c358b73df9fb91ac27): Total: 0.083 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-2026-12-11 09:40:55.628 Unity[2138:85218] NSEventModifierFlagFunction specified to -setKeyEquivalentModifierMask: for item <NSMenuItem: 0x787913ab20 SDF, ke='Command-F12'>, but is only supported for system-provided menu items; will not be used
-Importing 'GUID: fb78134ddae2b45c88151af83c2b1076 - Path: Assets/Prefab/ObjectSpawner.prefab' with importer (PrefabImporter)
-Imported 'GUID: fb78134ddae2b45c88151af83c2b1076' -> (Import Result ID: '4e2e8b6d66beb0268c9c6b7828a7ea0f') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=438f237862fd905b65fa1bf05b732891 DependenciesID=60d9f9c522458af5832bb1347ebaea66 StaticDependenciesID=197772e8d9904c96affaa92d67d71180 
-Asset Pipeline Refresh (id=3a22fbc91b5f24e20b20afed0b48057e): Total: 0.040 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
-[Worker0] Imported GUID: fb78134ddae2b45c88151af83c2b1076 - Path: Assets/Prefab/ObjectSpawner.prefab - Importer: PreviewImporter -> (ImportResultId: '01967bb7a977bd0743dd9f456d636ceb') in 0.009480084 seconds
-[Worker0] Imported GUID: fb78134ddae2b45c88151af83c2b1076 - Path: Assets/Prefab/ObjectSpawner.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'eac5f19a988418fe9cd5811cbce3b5cd') in 0.008806375 seconds
-Importing 'GUID: 13fa570f1d5054c96b286d2a39f74591 - Path: Assets/Prefab/Falling Object.prefab' with importer (PrefabImporter)
-Imported 'GUID: 13fa570f1d5054c96b286d2a39f74591' -> (Import Result ID: 'ad43cfef6c9e92a8ddf32440664f3799') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=6b6e0b773121a01ae3ce2b430d5e5842 DependenciesID=d5f1c63d3602233227bee47a039ced59 StaticDependenciesID=2f4da1ac68938cec55a9da5ad6bd2f45 
-Asset Pipeline Refresh (id=ead04b7da27a64a7bba58b46624335f6): Total: 0.031 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
-2026-12-11 09:41:04.383 Unity[2138:85218] NSEventModifierFlagFunction specified to -setKeyEquivalentModifierMask: for item <NSMenuItem: 0x7879141860 SDF, ke='Command-F12'>, but is only supported for system-provided menu items; will not be used
-[Worker0] Imported GUID: 13fa570f1d5054c96b286d2a39f74591 - Path: Assets/Prefab/Falling Object.prefab - Importer: PreviewImporter -> (ImportResultId: '2d6ddd39dbb00b2e4df0c5c1f6a9473a') in 0.2472605 seconds
-[Worker0] Imported GUID: 13fa570f1d5054c96b286d2a39f74591 - Path: Assets/Prefab/Falling Object.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'e742a4300849b64c859cc2dd29d23b4a') in 0.021906708 seconds
-[Licensing::Client] Successfully resolved entitlement details
+Asset Pipeline Refresh (id=bd015c38d074440b0a3f0e10153265a6): Total: 0.089 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=c9c6f49316c0f49c3b852d42210b43f4): Total: 0.103 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=5156219d956a94b80aa83789b80882d6): Total: 0.098 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+IPCStream (hubIPCService): IPC stream failed to read (Not connected)
+Asset Pipeline Refresh (id=37deeea5fdb2e4b0989c41da9749a57d): Total: 0.089 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Client] Successfully updated the access token
-[Licensing::Module] Successfully updated access token: "t9s4jNjL"... (expires: 2026-12-11T07:54:13Z)
+[Licensing::Module] Successfully updated access token: "m4rL_u6S"... (expires: 2026-12-14T11:31:40Z)
+UPID Received '853b9ff2-81e0-40da-87ed-1f26affb0bfe'.
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+Asset Pipeline Refresh (id=948f27654daf24824b970b558671fe4a): Total: 0.102 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=516fc9d68d9f74d81ac3011477a00c28): Total: 0.084 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully updated the access token
+[Licensing::Module] Successfully updated access token: "bhKHsBDS"... (expires: 2026-12-14T13:32:26Z)
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Client] Successfully updated the access token
-[Licensing::Module] Successfully updated access token: "8wFzrO2w"... (expires: 2026-12-11T10:03:02Z)
+[Licensing::Module] Successfully updated access token: "AUe1PTP5"... (expires: 2026-12-14T15:31:55Z)
+UPID Received '853b9ff2-81e0-40da-87ed-1f26affb0bfe'.
 [Licensing::Client] Successfully resolved entitlement details
-Asset Pipeline Refresh (id=2872ac200c91646b286a53ff87573ce2): Total: 0.191 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-2026-12-11 14:00:03.701 Unity[2138:85218] NSEventModifierFlagFunction specified to -setKeyEquivalentModifierMask: for item <NSMenuItem: 0x787913a080 SDF, ke='Command-F12'>, but is only supported for system-provided menu items; will not be used
-[Worker0] Imported GUID: 00000000000000003000000000000000 - Path: ProjectSettings/TagManager.asset - Importer: PreviewImporter -> (ImportResultId: 'ddace226f56c8a78b624dbe345a4446d') in 0.054519292 seconds
-Asset Pipeline Refresh (id=ebc105d308f6e418286e1c53235a3b51): Total: 0.101 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Asset Pipeline Refresh (id=8125d9286a4ce4514a6ab0d3dcb2ab65): Total: 0.106 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
-AssetDatabase: script compilation time: 0.011244s
 [Licensing::Client] Successfully resolved entitlement details
-Starting: /Applications/Unity/Hub/Editor/6000.6.12f1/Unity.app/Contents/Resources/BuildPipeline/bee_backend --ipc --defer-dag-verification --dagfile="Library/Bee/200b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
-WorkingDir: /Users/mahesh/CatchGame
-ExitCode: 0 Duration: 1s336ms
-[ 871/1167  0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
-[1163/1167  1s] Csc Library/Bee/artifacts/200b0aE.dag/Assembly-CSharp.dll (+2 others)
-[1164/1167  0s] ILPostProcess Library/Bee/artifacts/200b0aE.dag/post-processed/Assembly-CSharp.dll (+pdb)
-Processing assembly Library/Bee/artifacts/200b0aE.dag/Assembly-CSharp.dll, with 145 defines and 377 references
-processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
-1 processor(s) skipped this assembly
-running Unity.Jobs.CodeGen.JobsILPostProcessor
-[1165/1167  0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.dll
-[1166/1167  0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.pdb
-*** Tundra build success (1.31 seconds), 5 items updated, 1167 evaluated
-Total cache size 113809824
-Total cache size after purge 113809824, took 00:00:00.0727693
-Reloading assemblies after forced synchronous recompile.
-Begin MonoManager ReloadAssembly
-2026-12-11 14:14:55.331 Unity[2138:85218] NSEventModifierFlagFunction specified to -setKeyEquivalentModifierMask: for item <NSMenuItem: 0x7879140640 SDF, ke='Command-F12'>, but is only supported for system-provided menu items; will not be used
-Refreshing native plugins compatible for Editor in 2.07 ms, found 3 plugins.
-Native extension for OSXStandalone target not found
-Native extension for WebGL target not found
-[MODES] ModeService[none].Initialize
-[MODES] ModeService[none].LoadModes
-2026-12-11 14:14:56.511 Unity[2138:85218] NSEventModifierFlagFunction specified to -setKeyEquivalentModifierMask: for item <NSMenuItem: 0x78791438e0 SDF, ke='Command-F12'>, but is only supported for system-provided menu items; will not be used
-ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
-Scripting: successfully reloaded assembly
-- Finished resetting the current domain, in  0.956 seconds
-Domain Reload Profiling: 1578ms
-	BeginReloadAssembly (381ms)
-		DisableScriptedObjects (65ms)
-		CreateAndSetChildDomain (182ms)
-	RebuildCommonClasses (7ms)
-	RebuildNativeTypeToScriptingClass (8ms)
-	initialDomainReloadingComplete (26ms)
-	LoadAllAssembliesAndSetupDomain (200ms)
-		LoadAssemblies (94ms)
-		TypeCache.Refresh (9ms)
-		AnalyzeDomain (85ms)
-			BuildScriptInfoCaches (74ms)
-			ResolveRequiredComponents (10ms)
-	FinalizeReload (956ms)
-		SetupLoadedEditorAssemblies (0ms)
-			BeforeProcessingInitializeOnLoad (200ms)
-			ProcessInitializeOnLoadAttributes (178ms)
-			ProcessInitializeOnLoadMethodAttributes (69ms)
-		AwakeInstancesAfterBackupRestoration (270ms)
-Importing 'GUID: fb78134ddae2b45c88151af83c2b1076 - Path: Assets/Prefab/ObjectSpawner.prefab' with importer (PrefabImporter)
-Imported 'GUID: fb78134ddae2b45c88151af83c2b1076' -> (Import Result ID: 'c88f39155f5d04f983b4354990e64acb') in 0.011 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=936efd02d3c54cfc3f764847f84972ca DependenciesID=e9fd55dbf8c1aa3abc023b8e7b370ea1 StaticDependenciesID=197772e8d9904c96affaa92d67d71180 
-
-Asset Pipeline Refresh (id=b8826860406374261a6fcf59cc1ea3f7): Total: 4.019 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-	(Values over 0.05ms)
-	Summary:
-		Imports: total=1 (actual=1, local cache=0, cache server=0)
-		Asset DB Process Time: managed=2 ms, native=1541 ms
-		Asset DB Callback time: managed=23 ms, native=7 ms
-		Scripting: domain reloads=1, domain reload time=656 ms, compile time=3 ms, other=0 ms
-		Project Asset Count: scripts=1691, non-scripts=3311
-		Asset File Changes: new=0, changed=2, moved=0, deleted=0
-		Scan Filter Count: 1
-	InvokePackagesCallback: 0.458ms
-	ApplyChangesToAssetFolders: 0.130ms
-	Scan: 274.697ms
-	Collect global state as custom dependencies: 1.392ms
-	ProcessAssetsWithTransientArtifactChanges: 3.008ms
-	CategorizeAssets: 124.957ms
-	CompileScripts: 2.871ms
-	ImportOutOfDateAssets: 976.952ms (960.652ms without children)
-		ImportManagerImport: 14.493ms (0.995ms without children)
-		CollectScriptTypesHashes: 3.005ms
-		ReloadNativeAssets: 0.526ms
-		UnloadImportedAssets: 0.380ms
-		ReloadImportedAssets: 1.090ms
-		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.422ms
-		ImportSchedulerStart: 0.462ms
-	PostProcessAllAssets: 24.092ms
-		PostProcessCallbackCreateDeferredMaterials 0.216ms
-		XRBuildSystem.XRAssetImported 0.071ms
-		MonoPostProcessAllAssets: 23.040ms
-			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 4.280ms
-			SyncVS.PostprocessSyncProject 2.747ms
-			BuilderAssetPostprocessor.OnPostprocessAllAssets 2.597ms
-			AssetChangedListener.OnPostprocessAllAssets 1.976ms
-			AssetPostprocessor.OnPostprocessAllAssets 1.293ms
-			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 0.667ms
-			SpeedTree9Postprocessor.OnPostprocessAllAssets 0.598ms
-			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.500ms
-			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 0.437ms
-			EditModeScopePostprocessor.OnPostprocessAllAssets 0.329ms
-			MaterialPostprocessor.OnPostprocessAllAssets 0.276ms
-			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.256ms
-			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.249ms
-			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.214ms
-			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.205ms
-			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.191ms
-			SpriteEditorTexturePostprocessor.OnPostprocessAllAssets 0.180ms
-			SpriteSlicePostprocessor.OnPostprocessAllAssets 0.136ms
-			SpriteShapeAssetPostProcessor.OnPostprocessAllAssets 0.135ms
-			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.120ms
-			AudioMixerPostprocessor.OnPostprocessAllAssets 0.119ms
-			TextAssetPostProcessor.OnPostprocessAllAssets 0.111ms
-			PostProcessor.OnPostprocessAllAssets 0.103ms
-			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 0.094ms
-			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.093ms
-			AssetEvents.OnPostprocessAllAssets 0.077ms
-			StyleCatalogPostProcessor.OnPostprocessAllAssets 0.073ms
-			UVCSAssetPostprocessor.OnPostprocessAllAssets 0.071ms
-			SpriteLibraryAssetPostprocessor.OnPostprocessAllAssets 0.066ms
-	PostAssetChangesProfiler: 2.772ms
-	PersistCurrentRevisions: 0.152ms
-	GenerateScriptTypeHashes: 1.207ms
-	GenerateScriptTypeSerializationHashes: 2.230ms
-	Untracked: 688.543ms
-
 [Licensing::Client] Successfully resolved entitlement details
-2026-12-11 14:14:57.992 Unity[2138:85218] NSEventModifierFlagFunction specified to -setKeyEquivalentModifierMask: for item <NSMenuItem: 0x78790ccbe0 SDF, ke='Command-F12'>, but is only supported for system-provided menu items; will not be used
-2026-12-11 14:14:57.994 Unity[2138:85218] NSEventModifierFlagFunction specified to -setKeyEquivalentModifierMask: for item <NSMenuItem: 0x78791432a0 SDF, ke='Command-F12'>, but is only supported for system-provided menu items; will not be used
+[Licensing::Client] Successfully updated the access token
+[Licensing::Module] Successfully updated access token: "vnEhMp0t"... (expires: 2026-12-14T17:47:00Z)
 [Licensing::Client] Successfully resolved entitlement details
-2026-12-11 14:14:58.099 Unity[2138:85218] NSEventModifierFlagFunction specified to -setKeyEquivalentModifierMask: for item <NSMenuItem: 0x78791438e0 SDF, ke='Command-F12'>, but is only supported for system-provided menu items; will not be used
-[Worker0] Imported GUID: fb78134ddae2b45c88151af83c2b1076 - Path: Assets/Prefab/ObjectSpawner.prefab - Importer: PreviewImporter -> (ImportResultId: 'd2bb1c3644f85a2c5d180cc2f9af74b2') in 0.023199333 seconds
 [Licensing::Client] Successfully resolved entitlement details
-[Worker0] Imported GUID: 127102910d10c4c9d9925a086418832e - Path: Assets/Script/GameManager.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '00dd0028174780f2765c5738176f4c15') in 0.072274291 seconds
-[Worker1] Imported GUID: 744e85da0b7e246ab81e64d685b1795c - Path: Assets/Script/ObjectSpawner.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'f71f110494f40d75e7e6539cd9be0165') in 0.075209792 seconds
-Asset Pipeline Refresh (id=c599f0042ed38494fb6de1a447c190f5): Total: 0.089 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Asset Pipeline Refresh (id=c5e4b5d52ca934372b9ecfd30acffa71): Total: 0.084 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Asset Pipeline Refresh (id=f140dc163d53b44f79705eae9ca9cab8): Total: 0.095 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Asset Pipeline Refresh (id=b16e6637dce874852a30b3d6fd1441f5): Total: 0.113 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Asset Pipeline Refresh (id=6275d1fb2109c427f84922039f279350): Total: 0.081 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-2026-12-11 14:19:16.713 Unity[2138:85218] NSEventModifierFlagFunction specified to -setKeyEquivalentModifierMask: for item <NSMenuItem: 0x7879147ca0 SDF, ke='Command-F12'>, but is only supported for system-provided menu items; will not be used
-Script 'Foo.cs' will not be compiled because it exists outside the Assets folder and does not to belong to any assembly definition file.
-Script 'Foo.cs' will not be compiled because it exists outside the Assets folder and does not to belong to any assembly definition file.
-Asset Pipeline Refresh (id=5d0712b3cb4e94d559dae35229fdbf8d): Total: 0.092 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Script 'Foo.cs' will not be compiled because it exists outside the Assets folder and does not to belong to any assembly definition file.
-Script 'Foo.cs' will not be compiled because it exists outside the Assets folder and does not to belong to any assembly definition file.
-Asset Pipeline Refresh (id=adb002c3234b841f581ce8c5a06d2e52): Total: 0.085 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Asset Pipeline Refresh (id=7770399e3bd464c15819d78bb999c8ab): Total: 0.077 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Asset Pipeline Refresh (id=0d0d7e69a7182416f89ba1a3a4af5da2): Total: 0.088 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Asset Pipeline Refresh (id=0dcaef736611a4a97a609b3bb1b3cee8): Total: 0.080 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Asset Pipeline Refresh (id=2d3385d82a6d64b2faa468942e8a1b03): Total: 0.078 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Asset Pipeline Refresh (id=fe535173493eb40e3b2e1f580fb47266): Total: 0.088 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Asset Pipeline Refresh (id=e7b54db24c30447c6a19d53475c7569b): Total: 0.074 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully updated the access token
+[Licensing::Module] Successfully updated access token: "yYc8eBTL"... (expires: 2026-12-14T19:56:01Z)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully updated the access token
+[Licensing::Module] Successfully updated access token: "IGhPwbm0"... (expires: 2026-12-14T22:00:02Z)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully updated the access token
+[Licensing::Module] Successfully updated access token: "v43a9SXT"... (expires: 2026-12-15T00:02:14Z)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully updated the access token
+[Licensing::Module] Successfully updated access token: "46-x4gHV"... (expires: 2026-12-15T02:07:16Z)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully updated the access token
+[Licensing::Module] Successfully updated access token: "E7ond5cG"... (expires: 2026-12-15T04:20:05Z)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully updated the access token
+[Licensing::Module] Successfully updated access token: "xHIb-X2S"... (expires: 2026-12-15T06:19:05Z)
+UPID Received '853b9ff2-81e0-40da-87ed-1f26affb0bfe'.
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully updated the access token
+[Licensing::Module] Successfully updated access token: "C6sjO2gA"... (expires: 2026-12-15T08:18:52Z)
+UPID Received '853b9ff2-81e0-40da-87ed-1f26affb0bfe'.
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+Asset Pipeline Refresh (id=13c49bf6a6b9e40ea8244440021a936e): Total: 0.171 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+2026-12-15 13:28:30.396 Unity[16597:583486] NSEventModifierFlagFunction specified to -setKeyEquivalentModifierMask: for item <NSMenuItem: 0x7cde9fa760 SDF, ke='Command-F12'>, but is only supported for system-provided menu items; will not be used
+Importing 'GUID: 00000000000000009000000000000000 - Path: ProjectSettings/QualitySettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 00000000000000009000000000000000' -> (Import Result ID: 'ad6ca2034549a8dd6f88c2e2fb528c97') in 0.009 seconds [static dependencies only]. Details - ImportResultOutputID=2a108b3da874f726c62fbe5f12be4a8a DependenciesID=1aedbe56ae62f321fe459982db2fa012 StaticDependenciesID=e9a43e809c5953780a851aff477bfce8 
+Asset Pipeline Refresh (id=1efd5f22c1ee844ca9bb8eac87e9b687): Total: 0.029 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 89a4f371357e046f9828e0a85fbc051c - Path: Assets/Scenes/CatchGame.unity' with importer (DefaultImporter)
+Imported 'GUID: 89a4f371357e046f9828e0a85fbc051c' -> (Import Result ID: 'fca2e9755da512779d6668a49f9e2d1e') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=561c1092077b5cf0fc01dbdb456feb40 DependenciesID=a6c97204702bb7424de66718b8c4d756 StaticDependenciesID=3e487dbcc17a2de31fa6fd1836962d3d 
+Asset Pipeline Refresh (id=c317d7430f7d4472081332b178006c06): Total: 0.064 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Worker0] Imported GUID: 89a4f371357e046f9828e0a85fbc051c - Path: Assets/Scenes/CatchGame.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '028c9b2d5ef0588ea7f0dec31c3625c1') in 0.012085458 seconds
+[Licensing::Client] Successfully updated the access token
+[Licensing::Module] Successfully updated access token: "BXGLsWd4"... (expires: 2026-12-15T10:18:11Z)
+UPID Received '853b9ff2-81e0-40da-87ed-1f26affb0bfe'.
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+Asset Pipeline Refresh (id=6ce0f2eb4d8164a13ab7bf49998ab787): Total: 0.114 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=d1e2e360d268c4933a9779466aac08fd): Total: 0.088 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=983bdc2de2c294d27b8ffaf4b5005801): Total: 0.080 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+MonoPathRemapper: Attempts to remap: 65191; Successful remaps: 24700
+Thread 0x7527697000 may have been prematurely finalized
+Thread 0x75024c7000 may have been prematurely finalized
+2026-12-15 15:15:14.561 Unity[16597:583486] NSEventModifierFlagFunction specified to -setKeyEquivalentModifierMask: for item <NSMenuItem: 0x7cdd52c140 SDF, ke='Command-F12'>, but is only supported for system-provided menu items; will not be used
+Serialized file version minimum: 22, current 23
+[LAYOUT] About to save layout /Users/mahesh/CatchGame/UserSettings/Layouts/default-6000.dwlt
+[LAYOUT] About to save layout /Users/mahesh/Library/Preferences/Unity/Editor-5.x/Layouts/current/default-6000.dwlt
+Thread 0x7527907000 may have been prematurely finalized
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Thread 0x176377000 may have been prematurely finalized
+Thread 0x17625f000 may have been prematurely finalized
+Thread 0x17651b000 may have been prematurely finalized
+Thread 0x176403000 may have been prematurely finalized
+Thread 0x1762eb000 may have been prematurely finalized
+Thread 0x17648f000 may have been prematurely finalized
+Thread 0x1765a7000 may have been prematurely finalized
+Thread 0x1766bf000 may have been prematurely finalized
+Thread 0x176633000 may have been prematurely finalized
+Thread 0x7519caf000 may have been prematurely finalized
+Thread 0x7513d3f000 may have been prematurely finalized
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+[Licensing::IpcConnector] LicenseClient-mahesh-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-mahesh channel disconnected successfully.
+Shut down UDS service system complete
+Thread 0x17ff43000 may have been prematurely finalized
+Lingering sessions upon destruction of worker manager
+Unity Data Store service was successfully shut down
+UDS shutting down local client system
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+CodeReloadManager destroyed
+debugger-agent: Unable to listen on 51
+VBCSCompilerPreWarmer: requested VBCSCompiler shutdown
+Checking for leaked weakptr:
+  Found no leaked weakptrs.
+[Package Manager] Server process was shutdown
+##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1797327915847,"processId":16597,"allocatedMemory":13227537,"memoryLabels":[{"Default":246855},{"Permanent":15672},{"Thread":1056776},{"Manager":818710},{"VertexData":8},{"Geometry":416},{"Shader":855631},{"Material":212},{"TextureCache":608},{"GfxDevice":47232},{"GfxThread":4480},{"Animation":968},{"FreeType":8},{"FontEngine":736},{"Physics":2002},{"Physics2D":16},{"Serialization":34176},{"Input":43216},{"JobScheduler":456},{"TextLib":22467},{"Mono":56},{"MonoCode":72},{"ScriptingNativeRuntime":155024},{"BaseObject":50120},{"Resource":1460},{"Renderer":2736},{"Transform":4733},{"File":22442},{"WebCam":32},{"Culling":32},{"Terrain":11346},{"Wind":24},{"String":619271},{"StaticString":3808},{"Utility":2692064},{"PoolAlloc":2200},{"AI":80},{"TypeTree":17293},{"ScriptManager":12688},{"CodeReload":448},{"RuntimeInitializeOnLoadManager":64},{"Sprites":102},{"SpriteAtlas":120},{"GI":7240},{"Director":8288},{"CloudService":7440},{"WebRequest":8781},{"VR":49426},{"SceneManager":616},{"Video":2112},{"LazyScriptCache":32},{"NativeArray":936},{"Camera":1177},{"Secure":12361},{"SerializationCache":9704},{"APIUpdating":10320},{"Subsystems":336},{"VirtualTexturing":57504},{"StaticSafetyDebugInfo":278528},{"Baselib":16},{"Analytics":568},{"Hierarchy":1492},{"UIElements":40},{"CoreStats":14696},{"Identifiers":7152},{"EntityIdStore":33152},{"Gui":280778},{"EditorUtility":619468},{"VersionControl":8},{"Undo":939},{"AssetDatabase":4975558},{"AssetImporter":40},{"EditorGi":328},{"UnityConnect":41664},{"Upm":1788},{"UpmDiagnostics":8},{"AssetCompliance":96},{"DrivenProperties":72},{"HubClient":848},{"LocalIPC":256},{"ProfilerEditor":9738},{"CoreBusinessMetrics":3206},{"Windowing":416},{"TLS":14052},{"Licensing":13469},{"AssetReference":32},{"IPCStream":7020}]}

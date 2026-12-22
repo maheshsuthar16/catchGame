@@ -7,7 +7,16 @@ Darwin version:          27.2.0
 Architecture:            arm64
 Running under Rosetta:   NO
 Available memory:        16384 MB
-Date:                    2026-12-11T03:40:54Z
+Date:                    2026-12-14T05:49:44Z
+Initialising UDS system complete:
+  - System type: Client
+  - Resource namespace: 2cd550210a5b4a3881ae5d30644834dc
+  - Shared memory size: 1073741824
+  - Command buffer id: 1052672
+  - Command buffer size: 8192
+  - Hashmap size: 4194304
+  - Service connected: true
+  - Service working directory: Library/DataStore/
 
 COMMAND LINE ARGUMENTS:
 /Applications/Unity/Hub/Editor/6000.6.12f1/Unity.app/Contents/MacOS/Unity
@@ -21,9 +30,9 @@ AssetImportWorkerHW0
 -logFile
 Logs/AssetImportWorkerHW0.log
 -srvPort
-49239
+53747
 -parentPid
-2138
+16597
 -analyticsCloudUserId
 anonymous
 -analyticsCloudProjectId
@@ -88,7 +97,7 @@ Successfully changed project path to: /Users/mahesh/CatchGame
     "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
 Player connection [8759251712]  Target information:
 
-Player connection [8759251712]  * "[IP] 192.168.0.100 [Port] 0 [Flags] 2 [Guid] 769146503 [EditorId] 769146503 [Version] 1048832 [Id] OSXEditor(0,Mahesh-Suthars-MacBook-Air.local) [Debug] 1 [PackageName] OSXEditor [ProjectName] Editor" 
+Player connection [8759251712]  * "[IP] 192.168.0.100 [Port] 0 [Flags] 2 [Guid] 3845013125 [EditorId] 3845013125 [Version] 1048832 [Id] OSXEditor(0,Mahesh-Suthars-MacBook-Air.local) [Debug] 1 [PackageName] OSXEditor [ProjectName] Editor" 
 
 Player connection [8759251712] Host joined multi-casting on [225.0.0.222:54997]...
 Player connection [8759251712] Host joined alternative multi-casting on [225.0.0.222:34997]...
@@ -96,17 +105,7 @@ JobSystem: Creating JobQueue using job-worker-count value 4
 Input System module state changed to: Initialized.
 [Physics::Module] Initialized fallback backend.
 [Physics::Module] Id: 0xdecafbad
-Initialising UDS system complete:
-  - System type: Client
-  - Resource namespace: 2cd550210a5b4a3881ae5d30644834dc
-  - Shared memory size: 1073741824
-  - Command buffer id: 1052672
-  - Command buffer size: 8192
-  - Hashmap size: 4194304
-  - Service connected: true
-  - Service working directory: Library/DataStore/
 Library Redirect Path: Library/
-Refreshing native plugins compatible for Editor in 2.38 ms, found 3 plugins.
 [Physics::Module] Selected backend (deferred post-plugins).
 [Physics::Module] Name: PhysX
 [Physics::Module] Id: 0xf2b8ea05
@@ -135,13 +134,13 @@ Mono path[0] = '/Applications/Unity/Hub/Editor/6000.6.12f1/Unity.app/Contents/Re
 Mono path[1] = '/Applications/Unity/Hub/Editor/6000.6.12f1/Unity.app/Contents/Resources/Scripting/BCLExtensions/runtime/netstandard2.1'
 Mono path[2] = '/Applications/Unity/Hub/Editor/6000.6.12f1/Unity.app/Contents/Resources/Scripting/MonoBleedingEdge/lib/mono/unityjit-macos'
 Mono config path = '/Applications/Unity/Hub/Editor/6000.6.12f1/Unity.app/Contents/Resources/Scripting/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56171
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56633
 CodeReloadManager initialized
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
 Register platform support module: /Applications/Unity/Hub/Editor/6000.6.12f1/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
 Register platform support module: /Applications/Unity/Hub/Editor/6000.6.12f1/PlaybackEngines/MacStandaloneSupport/UnityEditor.OSXStandalone.Extensions.dll
-Registered in 0.000351 seconds.
+Registered in 0.000328 seconds.
 Native extension for OSXStandalone target not found
 Native extension for WebGL target not found
 Package Manager log level set to [2]
@@ -150,33 +149,33 @@ Package Manager log level set to [2]
 [Package Manager] Cannot connect to Unity Package Manager local server
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Scripting: successfully reloaded assembly
-- Finished resetting the current domain, in  0.213 seconds
-Domain Reload Profiling: 445ms
-	BeginReloadAssembly (44ms)
-	RebuildCommonClasses (6ms)
-	RebuildNativeTypeToScriptingClass (10ms)
-	initialDomainReloadingComplete (25ms)
-	LoadAllAssembliesAndSetupDomain (147ms)
-		LoadAssemblies (44ms)
-		TypeCache.Refresh (105ms)
-			TypeCache.ScanAssembly (97ms)
-		AnalyzeDomain (0ms)
-	FinalizeReload (213ms)
+- Finished resetting the current domain, in  0.219 seconds
+Domain Reload Profiling: 435ms
+	BeginReloadAssembly (36ms)
+	RebuildCommonClasses (3ms)
+	RebuildNativeTypeToScriptingClass (8ms)
+	initialDomainReloadingComplete (23ms)
+	LoadAllAssembliesAndSetupDomain (145ms)
+		LoadAssemblies (36ms)
+		TypeCache.Refresh (102ms)
+			TypeCache.ScanAssembly (94ms)
+		AnalyzeDomain (1ms)
+	FinalizeReload (219ms)
 		SetupLoadedEditorAssemblies (0ms)
 			BeforeProcessingInitializeOnLoad (42ms)
-			ProcessInitializeOnLoadAttributes (35ms)
-			ProcessInitializeOnLoadMethodAttributes (90ms)
+			ProcessInitializeOnLoadAttributes (37ms)
+			ProcessInitializeOnLoadMethodAttributes (92ms)
 Initializing Unity extensions:
 [Licensing::Module] Connecting to the Unity Licensing Client...
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-mahesh" at "2026-12-11T03:40:55.570888Z"
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-mahesh" at "2026-12-14T05:49:45.279135Z"
 [Licensing::Client] Handshaking with LicensingClient:
   Version:                 1.19.0+4cc3dda
-  Session Id:              da5c35f0509047a5b143b692b33d5ddb
+  Session Id:              754eb34b5d4942d4b3f2196f96d0b5d3
   Correlation Id:          b8c69dff91dd0916aff9267c814419d3
-  External correlation Id: 4010233036513575521
+  External correlation Id: 2825594589456217465
   Machine Id:              Tqa3f/tz79g4brn9t2rNEuzSnJ4=
-[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-mahesh" (connect: 0.00s, validation: 0.00s, handshake: 0.03s)
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-mahesh-notifications" at "2026-12-11T03:40:55.603726Z"
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-mahesh" (connect: 0.00s, validation: 0.00s, handshake: 0.04s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-mahesh-notifications" at "2026-12-14T05:49:45.322348Z"
 [Licensing::Module] The re-connection attempt was successful.
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Module] License group:
@@ -202,25 +201,25 @@ Native extension for WebGL target not found
 [Package Manager] Cannot connect to Unity Package Manager local server
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Scripting: successfully reloaded assembly
-- Finished resetting the current domain, in  0.403 seconds
-Domain Reload Profiling: 806ms
-	BeginReloadAssembly (96ms)
+- Finished resetting the current domain, in  0.396 seconds
+Domain Reload Profiling: 788ms
+	BeginReloadAssembly (90ms)
 		DisableScriptedObjects (3ms)
-		CreateAndSetChildDomain (22ms)
+		CreateAndSetChildDomain (15ms)
 	RebuildCommonClasses (4ms)
 	RebuildNativeTypeToScriptingClass (8ms)
-	initialDomainReloadingComplete (21ms)
-	LoadAllAssembliesAndSetupDomain (274ms)
-		LoadAssemblies (111ms)
-		TypeCache.Refresh (94ms)
-			TypeCache.ScanAssembly (83ms)
-		AnalyzeDomain (32ms)
-			BuildScriptInfoCaches (29ms)
-	FinalizeReload (403ms)
+	initialDomainReloadingComplete (20ms)
+	LoadAllAssembliesAndSetupDomain (270ms)
+		LoadAssemblies (105ms)
+		TypeCache.Refresh (91ms)
+			TypeCache.ScanAssembly (80ms)
+		AnalyzeDomain (31ms)
+			BuildScriptInfoCaches (28ms)
+	FinalizeReload (397ms)
 		SetupLoadedEditorAssemblies (0ms)
-			BeforeProcessingInitializeOnLoad (46ms)
-			ProcessInitializeOnLoadAttributes (188ms)
-			ProcessInitializeOnLoadMethodAttributes (83ms)
+			BeforeProcessingInitializeOnLoad (50ms)
+			ProcessInitializeOnLoadAttributes (181ms)
+			ProcessInitializeOnLoadMethodAttributes (75ms)
 		AwakeInstancesAfterBackupRestoration (3ms)
 AcceleratorClientConnectionCallback - disconnected - :0
 Launching external process: /Applications/Unity/Hub/Editor/6000.6.12f1/Unity.app/Contents/Helpers/UnityShaderCompiler
@@ -231,273 +230,125 @@ Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support con
 Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
 Launched and connected shader compiler UnityShaderCompiler after 0.01 seconds
 Unloading 26 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 7584 unused Assets / (6.9 MB). Loaded Objects now: 8568.
-Memory consumption went from 206.8 MB to 200.0 MB.
-Total: 4.516333 ms (FindLiveObjects: 0.369417 ms CreateObjectMapping: 0.114166 ms MarkObjects: 3.353875 ms  DeleteObjects: 0.605375 ms)
+Unloading 7618 unused Assets / (5.0 MB). Loaded Objects now: 8620.
+Memory consumption went from 207.3 MB to 202.3 MB.
+Total: 5.372042 ms (FindLiveObjects: 0.432625 ms CreateObjectMapping: 0.130625 ms MarkObjects: 3.962917 ms  DeleteObjects: 0.761125 ms)
 
 ========================================================================
 Received Import Request.
-  Time of request: 2026-12-11T03:41:08.408351Z
-  Time since last request: 3482.87409145799984 seconds.
+  Time of request: 2026-12-14T05:49:48.338273Z
+  Time since last request: 33004.50258233299974 seconds.
   importAddress: GUID: 0effe061c71064063875331787e2d1b4 - Path: Assets/Script/FallingObject.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
 Importing 'GUID: 0effe061c71064063875331787e2d1b4 - Path: Assets/Script/FallingObject.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 0effe061c71064063875331787e2d1b4' -> (Import Result ID: 'bcdeb2cac534bbaa88fc5702f20d67f2') in 0.039 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=21c6fadda0bdadfd4dcde76c2c21cbb4 DependenciesID=62ca82ea72ceed8f6c30b56fad9fa848 StaticDependenciesID=8f2a34a76e7bc0db9a551d1b506f555a 
+Imported 'GUID: 0effe061c71064063875331787e2d1b4' -> (Import Result ID: '016abb93c7926f88f5fa598e20287d96') in 0.040 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=669616d5956644baac69d68746ddcd9d DependenciesID=ec1dadd74c21342c623807f6313570ee StaticDependenciesID=330461e9233b01631116f6b16bdab0bf 
 Number of updated asset objects reloaded before import = 0
 Number of asset objects unloaded after import = 0
 ========================================================================
 Received Import Request.
-  Time of request: 2026-12-11T03:41:08.455755Z
-  Time since last request: 0.000036834 seconds.
-  importAddress: GUID: 89a4f371357e046f9828e0a85fbc051c - Path: Assets/Scenes/CatchGame.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 89a4f371357e046f9828e0a85fbc051c - Path: Assets/Scenes/CatchGame.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 89a4f371357e046f9828e0a85fbc051c' -> (Import Result ID: 'ffcc41b6d6845b5c2c025bf3eb78c422') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a6ad731c0d101085c1d973ecff32052f DependenciesID=e614820f1ae4e2017d01d76237e3657b StaticDependenciesID=13bc3369fd056c1e93c3e8d3585922a8 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-WARNING: Shader Unsupported: 'Universal Render Pipeline/VR/SpatialMapping/Wireframe' - All subshaders removed
-WARNING: Shader Did you use #pragma only_renderers and omit this platform?
-WARNING: Shader If subshaders removal was intentional, you may have forgotten turning Fallback off?
-Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
-Refreshing native plugins compatible for Editor in 2.29 ms, found 3 plugins.
-Unloading 26 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 27 unused Assets / (2.9 MB). Loaded Objects now: 8570.
-Memory consumption went from 201.2 MB to 198.3 MB.
-Total: 4.596791 ms (FindLiveObjects: 0.239333 ms CreateObjectMapping: 0.061792 ms MarkObjects: 4.034125 ms  DeleteObjects: 0.186041 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-11T04:05:21.010803Z
-  Time since last request: 1452.54680616700011 seconds.
-  importAddress: GUID: 744e85da0b7e246ab81e64d685b1795c - Path: Assets/Script/ObjectSpawner.cs - Importer: PreviewImporter
-Importing 'GUID: 744e85da0b7e246ab81e64d685b1795c - Path: Assets/Script/ObjectSpawner.cs - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: 744e85da0b7e246ab81e64d685b1795c' -> (Import Result ID: '8cdecae5f1c131b41027afdc5d22f79d') in 0.000 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2b8b009b43f894148c9ccbb550658d76 DependenciesID=a4ba69fea2442af4745c79313edf3307 StaticDependenciesID=4c8a055020768870ae4fa4e362cf7d00 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 0
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-[Licensing::Client] Successfully resolved entitlement details
-Begin MonoManager ReloadAssembly
-Thread 0x7516b73000 may have been prematurely finalized
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-Native extension for OSXStandalone target not found
-Native extension for WebGL target not found
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
-Scripting: successfully reloaded assembly
-- Finished resetting the current domain, in  0.347 seconds
-Domain Reload Profiling: 781ms
-	BeginReloadAssembly (127ms)
-		DisableScriptedObjects (12ms)
-		CreateAndSetChildDomain (32ms)
-	RebuildCommonClasses (4ms)
-	RebuildNativeTypeToScriptingClass (7ms)
-	initialDomainReloadingComplete (27ms)
-	LoadAllAssembliesAndSetupDomain (270ms)
-		LoadAssemblies (154ms)
-		TypeCache.Refresh (8ms)
-		AnalyzeDomain (80ms)
-			BuildScriptInfoCaches (76ms)
-	FinalizeReload (347ms)
-		SetupLoadedEditorAssemblies (0ms)
-			BeforeProcessingInitializeOnLoad (46ms)
-			ProcessInitializeOnLoadAttributes (167ms)
-			ProcessInitializeOnLoadMethodAttributes (32ms)
-		AwakeInstancesAfterBackupRestoration (9ms)
-WARNING: Shader Unsupported: 'Universal Render Pipeline/VR/SpatialMapping/Wireframe' - All subshaders removed
-WARNING: Shader Did you use #pragma only_renderers and omit this platform?
-WARNING: Shader If subshaders removal was intentional, you may have forgotten turning Fallback off?
-Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
-Unloading 26 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 7582 unused Assets / (4.9 MB). Loaded Objects now: 8573.
-Memory consumption went from 220.6 MB to 215.6 MB.
-Total: 5.409584 ms (FindLiveObjects: 0.382583 ms CreateObjectMapping: 0.126458 ms MarkObjects: 3.926792 ms  DeleteObjects: 0.904250 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-11T04:09:34.085031Z
-  Time since last request: 253.06629329200001 seconds.
+  Time of request: 2026-12-14T05:49:48.387476Z
+  Time since last request: 0.00005075 seconds.
   importAddress: GUID: 744e85da0b7e246ab81e64d685b1795c - Path: Assets/Script/ObjectSpawner.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
 Importing 'GUID: 744e85da0b7e246ab81e64d685b1795c - Path: Assets/Script/ObjectSpawner.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 744e85da0b7e246ab81e64d685b1795c' -> (Import Result ID: 'fb709ec205f478b018db31e68d5c448a') in 0.038 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1ee72e89f73dfec09783b36beb1a7db9 DependenciesID=92a37661112d3176873cdff6c278c9c4 StaticDependenciesID=f34337e37904521903083b80dfbe478e 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 0
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-WARNING: Shader Unsupported: 'Universal Render Pipeline/VR/SpatialMapping/Wireframe' - All subshaders removed
-WARNING: Shader Did you use #pragma only_renderers and omit this platform?
-WARNING: Shader If subshaders removal was intentional, you may have forgotten turning Fallback off?
-Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
-Unloading 26 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 27 unused Assets / (3.0 MB). Loaded Objects now: 8573.
-Memory consumption went from 212.1 MB to 209.1 MB.
-Total: 4.418875 ms (FindLiveObjects: 0.244542 ms CreateObjectMapping: 0.104958 ms MarkObjects: 3.818875 ms  DeleteObjects: 0.178750 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-11T04:10:05.139767Z
-  Time since last request: 31.008133291 seconds.
-  importAddress: GUID: 53eba10ff628f4f77be687489e69f012 - Path: Assets/Prefab - Importer: PreviewImporter
-Importing 'GUID: 53eba10ff628f4f77be687489e69f012 - Path: Assets/Prefab - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: 53eba10ff628f4f77be687489e69f012' -> (Import Result ID: '131b872272511b04de69f955e1fa8414') in 0.000 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=309b689ab0aac35a8e06a118127a1e2b DependenciesID=ad6dff9fad6dbc6eaa42b14266da942d StaticDependenciesID=1749075560670623b9f2e23368f8d724 
+Imported 'GUID: 744e85da0b7e246ab81e64d685b1795c' -> (Import Result ID: 'ff4a0eba7d085bdc10385521a43be9af') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a626e5276e580a0a49669c66ba5842fc DependenciesID=fd2bd26356aaa2e4a16e3516ef4aa8dc StaticDependenciesID=5b6637f4aae8e5c0d091f7bf25145415 
 Number of updated asset objects reloaded before import = 0
 Number of asset objects unloaded after import = 0
 ========================================================================
 Received Import Request.
-  Time of request: 2026-12-11T04:10:05.931607Z
-  Time since last request: 0.783870083 seconds.
-  importAddress: GUID: 53eba10ff628f4f77be687489e69f012 - Path: Assets/Prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 53eba10ff628f4f77be687489e69f012 - Path: Assets/Prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 53eba10ff628f4f77be687489e69f012' -> (Import Result ID: 'd12d1bddcb3d018d822a9aebd47437d9') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7d5790ef8c91f907220ab3102e952c6d DependenciesID=0a2df5c79f0edc93da3920def1348349 StaticDependenciesID=6ef79c426cc521b3ded4050b529a8d71 
+  Time of request: 2026-12-14T05:49:48.397083Z
+  Time since last request: 0.000187709 seconds.
+  importAddress: GUID: 89a4f371357e046f9828e0a85fbc051c - Path: Assets/Scenes/CatchGame.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 89a4f371357e046f9828e0a85fbc051c - Path: Assets/Scenes/CatchGame.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 89a4f371357e046f9828e0a85fbc051c' -> (Import Result ID: '32360902d4fb3a6b0e55594b54b28df0') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6132c6b0bb6f484870d6a283ef254dc3 DependenciesID=cb8a78cbb86e1386938ee259fc1dc880 StaticDependenciesID=8cfd8bb7e414bed0377d5d96bb7f4b17 
 Number of updated asset objects reloaded before import = 0
 Number of asset objects unloaded after import = 1
 ========================================================================
 Received Import Request.
-  Time of request: 2026-12-11T04:10:19.419185Z
-  Time since last request: 13.478579542 seconds.
-  importAddress: GUID: b80adbd0689c1497bb5595aa88c7ff8a - Path: Assets/ObjectSpawner.prefab - Importer: PreviewImporter
-Importing 'GUID: b80adbd0689c1497bb5595aa88c7ff8a - Path: Assets/ObjectSpawner.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: b80adbd0689c1497bb5595aa88c7ff8a' -> (Import Result ID: 'e58cab10b056465c12970dc69b8a6a65') in 0.011 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=82e22b55329b4f4b47bcd8402dec12fc DependenciesID=1764431ecc323330521e47481c6255a0 StaticDependenciesID=427a40cfc30317efce580e3a7d1e30d9 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 5
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-11T04:10:20.404196Z
-  Time since last request: 0.96597675 seconds.
-  importAddress: GUID: b80adbd0689c1497bb5595aa88c7ff8a - Path: Assets/ObjectSpawner.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: b80adbd0689c1497bb5595aa88c7ff8a - Path: Assets/ObjectSpawner.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: b80adbd0689c1497bb5595aa88c7ff8a' -> (Import Result ID: '596294406e2206d57b4faea36919c99c') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a2a3bf2ba059d5906e4d4ec1b4c784ad DependenciesID=e32f7c171d968254a215c8f869c7a69d StaticDependenciesID=908d7be663bac6c91db372f6acc82719 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 5
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-11T04:10:23.284641Z
-  Time since last request: 2.862065208 seconds.
-  importAddress: GUID: b80adbd0689c1497bb5595aa88c7ff8a - Path: Assets/Script/ObjectSpawner.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: b80adbd0689c1497bb5595aa88c7ff8a - Path: Assets/Script/ObjectSpawner.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: b80adbd0689c1497bb5595aa88c7ff8a' -> (Import Result ID: '3c75274f00dafa27259a9a6ac1b3cdd5') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abcebbed6baf28b34b0fc27e5f7ec796 DependenciesID=cca1048d58a0be5b32c3b5824f020084 StaticDependenciesID=908d7be663bac6c91db372f6acc82719 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 5
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-11T04:10:55.622867Z
-  Time since last request: 32.329274917 seconds.
-  importAddress: GUID: fb78134ddae2b45c88151af83c2b1076 - Path: Assets/Prefab/ObjectSpawner.prefab - Importer: PreviewImporter
-Importing 'GUID: fb78134ddae2b45c88151af83c2b1076 - Path: Assets/Prefab/ObjectSpawner.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: fb78134ddae2b45c88151af83c2b1076' -> (Import Result ID: '01967bb7a977bd0743dd9f456d636ceb') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3a92d5ac115cd213bb190dbfefc95e70 DependenciesID=4c94ef153a1d3ea751ef417e101c4898 StaticDependenciesID=8d3fa54c372ecf1019a25998acce764f 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 5
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-11T04:10:56.618599Z
-  Time since last request: 0.986188333 seconds.
-  importAddress: GUID: fb78134ddae2b45c88151af83c2b1076 - Path: Assets/Prefab/ObjectSpawner.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: fb78134ddae2b45c88151af83c2b1076 - Path: Assets/Prefab/ObjectSpawner.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: fb78134ddae2b45c88151af83c2b1076' -> (Import Result ID: 'eac5f19a988418fe9cd5811cbce3b5cd') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0de88c802bc0232383976257f9bd1bb7 DependenciesID=9e77384c2a32a2115dc04dd5ff6df057 StaticDependenciesID=1dcb0c7847bc61f7fe856fda17bcc282 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 5
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-11T04:11:04.378529Z
-  Time since last request: 7.751094916 seconds.
-  importAddress: GUID: 13fa570f1d5054c96b286d2a39f74591 - Path: Assets/Prefab/Falling Object.prefab - Importer: PreviewImporter
-Importing 'GUID: 13fa570f1d5054c96b286d2a39f74591 - Path: Assets/Prefab/Falling Object.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: 13fa570f1d5054c96b286d2a39f74591' -> (Import Result ID: '2d6ddd39dbb00b2e4df0c5c1f6a9473a') in 0.240 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4748ccd355faa2a8b34490859666e5cf DependenciesID=af64601009a303800015944ae2f8bae1 StaticDependenciesID=25b59e04d3562b9f8cf6474b3f082126 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 9
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-11T04:11:05.325838Z
-  Time since last request: 0.699226417 seconds.
-  importAddress: GUID: 13fa570f1d5054c96b286d2a39f74591 - Path: Assets/Prefab/Falling Object.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 13fa570f1d5054c96b286d2a39f74591 - Path: Assets/Prefab/Falling Object.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 13fa570f1d5054c96b286d2a39f74591' -> (Import Result ID: 'e742a4300849b64c859cc2dd29d23b4a') in 0.013 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2ed33477bda45731cf730d6667c13457 DependenciesID=79419c286a2e467c9e559264aa40ad5b StaticDependenciesID=2b413aa59c00fa9493a03dc3a1812e06 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 9
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-11T08:30:03.713376Z
-  Time since last request: 3202.28287141600003 seconds.
-  importAddress: GUID: 00000000000000003000000000000000 - Path: ProjectSettings/TagManager.asset - Importer: PreviewImporter
-Importing 'GUID: 00000000000000003000000000000000 - Path: ProjectSettings/TagManager.asset - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: 00000000000000003000000000000000' -> (Import Result ID: 'ddace226f56c8a78b624dbe345a4446d') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a9de5dacb787dcd7900ea87c9e19fd79 DependenciesID=369fd140813b6fc8eb38d34bc829dd95 StaticDependenciesID=b7bae6eddbc7b4b298cdeca2fb57ab9c 
+  Time of request: 2026-12-14T05:49:48.407211Z
+  Time since last request: 0.000212375 seconds.
+  importAddress: GUID: d0f917ac63a174b098197ef643d9231f - Path: Assets/Script/PlayerController.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: d0f917ac63a174b098197ef643d9231f - Path: Assets/Script/PlayerController.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: d0f917ac63a174b098197ef643d9231f' -> (Import Result ID: 'aff45f40fc1d3e1421e9950e5ca3fd8f') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2363a42c0ee465468c7740faa16c25d8 DependenciesID=232ce266344dfa17868ef4032d973c13 StaticDependenciesID=c4c9adef94741847af42850aec262c24 
 Number of updated asset objects reloaded before import = 0
 Number of asset objects unloaded after import = 0
 ========================================================================
 Received Prepare
 AcceleratorClientConnectionCallback - disconnected - :0
-[Licensing::Client] Successfully resolved entitlement details
-Begin MonoManager ReloadAssembly
-Thread 0x17d5e3000 may have been prematurely finalized
-<CFData 0x79e57c3840 [0x1fec74fc8]>{length = 6, capacity = 6, bytes = 0x804715ecc1b3}
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-Native extension for OSXStandalone target not found
-Native extension for WebGL target not found
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
-Scripting: successfully reloaded assembly
-- Finished resetting the current domain, in  0.361 seconds
-Domain Reload Profiling: 796ms
-	BeginReloadAssembly (131ms)
-		DisableScriptedObjects (17ms)
-		CreateAndSetChildDomain (35ms)
-	RebuildCommonClasses (4ms)
-	RebuildNativeTypeToScriptingClass (7ms)
-	initialDomainReloadingComplete (25ms)
-	LoadAllAssembliesAndSetupDomain (267ms)
-		LoadAssemblies (146ms)
-		TypeCache.Refresh (9ms)
-		AnalyzeDomain (82ms)
-			BuildScriptInfoCaches (79ms)
-	FinalizeReload (361ms)
-		SetupLoadedEditorAssemblies (0ms)
-			BeforeProcessingInitializeOnLoad (51ms)
-			ProcessInitializeOnLoadAttributes (172ms)
-			ProcessInitializeOnLoadMethodAttributes (33ms)
-		AwakeInstancesAfterBackupRestoration (9ms)
 WARNING: Shader Unsupported: 'Universal Render Pipeline/VR/SpatialMapping/Wireframe' - All subshaders removed
 WARNING: Shader Did you use #pragma only_renderers and omit this platform?
 WARNING: Shader If subshaders removal was intentional, you may have forgotten turning Fallback off?
 Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
 Unloading 26 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 7583 unused Assets / (6.0 MB). Loaded Objects now: 8604.
-Memory consumption went from 232.7 MB to 226.7 MB.
-Total: 5.647958 ms (FindLiveObjects: 0.372459 ms CreateObjectMapping: 0.126916 ms MarkObjects: 3.993042 ms  DeleteObjects: 0.922750 ms)
+Unloading 29 unused Assets / (2.9 MB). Loaded Objects now: 8622.
+Memory consumption went from 201.6 MB to 198.6 MB.
+Total: 4.943083 ms (FindLiveObjects: 0.277500 ms CreateObjectMapping: 0.082500 ms MarkObjects: 4.308166 ms  DeleteObjects: 0.203917 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+WARNING: Shader Unsupported: 'Universal Render Pipeline/VR/SpatialMapping/Wireframe' - All subshaders removed
+WARNING: Shader Did you use #pragma only_renderers and omit this platform?
+WARNING: Shader If subshaders removal was intentional, you may have forgotten turning Fallback off?
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Unloading 26 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 26 unused Assets / (3.0 MB). Loaded Objects now: 8622.
+Memory consumption went from 199.0 MB to 196.1 MB.
+Total: 7.962291 ms (FindLiveObjects: 0.592667 ms CreateObjectMapping: 0.157667 ms MarkObjects: 6.934916 ms  DeleteObjects: 0.182875 ms)
 
 Prepare: number of updated asset objects reloaded= 0
 ========================================================================
 Received Import Request.
-  Time of request: 2026-12-11T08:44:58.547346Z
-  Time since last request: 894.78303954199998 seconds.
-  importAddress: GUID: fb78134ddae2b45c88151af83c2b1076 - Path: Assets/Prefab/ObjectSpawner.prefab - Importer: PreviewImporter
-Importing 'GUID: fb78134ddae2b45c88151af83c2b1076 - Path: Assets/Prefab/ObjectSpawner.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: fb78134ddae2b45c88151af83c2b1076' -> (Import Result ID: 'd2bb1c3644f85a2c5d180cc2f9af74b2') in 0.013 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3a92d5ac115cd213bb190dbfefc95e70 DependenciesID=3d10fd09f59d5e7df4dc240f436fdcc6 StaticDependenciesID=8d3fa54c372ecf1019a25998acce764f 
+  Time of request: 2026-12-14T07:20:24.452625Z
+  Time since last request: 5436.04281995800011 seconds.
+  importAddress: GUID: 13fa570f1d5054c96b286d2a39f74591 - Path: Assets/Prefab/Falling Object.prefab - Importer: PreviewImporter
+Importing 'GUID: 13fa570f1d5054c96b286d2a39f74591 - Path: Assets/Prefab/Falling Object.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 13fa570f1d5054c96b286d2a39f74591' -> (Import Result ID: '5c18136ca44ce53e3c45714bb7e94c4e') in 0.119 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4748ccd355faa2a8b34490859666e5cf DependenciesID=ffdc4b94904de7535e55f388e3942a25 StaticDependenciesID=5dbe61735a98aac4db4b8790f066ea9d 
 Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 5
+Number of asset objects unloaded after import = 9
 ========================================================================
 Received Import Request.
-  Time of request: 2026-12-11T08:44:59.513469Z
-  Time since last request: 0.942294667 seconds.
-  importAddress: GUID: 127102910d10c4c9d9925a086418832e - Path: Assets/Script/GameManager.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 127102910d10c4c9d9925a086418832e - Path: Assets/Script/GameManager.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 127102910d10c4c9d9925a086418832e' -> (Import Result ID: '00dd0028174780f2765c5738176f4c15') in 0.054 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5df697c9847bcfb58b195384bd6e564e DependenciesID=4e554ac6ce5126513904a3dc53e303f7 StaticDependenciesID=9b0fc3a5b8fc75b3f84de1da12b98ba2 
+  Time of request: 2026-12-14T07:20:25.448172Z
+  Time since last request: 0.8679775 seconds.
+  importAddress: GUID: 13fa570f1d5054c96b286d2a39f74591 - Path: Assets/Prefab/Falling Object.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 13fa570f1d5054c96b286d2a39f74591 - Path: Assets/Prefab/Falling Object.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 13fa570f1d5054c96b286d2a39f74591' -> (Import Result ID: 'ad39a539ff87619a630aa24f2d42c2d3') in 0.019 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9c155e23ea202512e030a1e51def61c9 DependenciesID=163072b1c1b21e11f35dc4c716e20a66 StaticDependenciesID=17dc747460ae200ef64b49572c913bc5 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-14T07:35:52.493697Z
+  Time since last request: 927.02060616599999 seconds.
+  importAddress: GUID: 0effe061c71064063875331787e2d1b4 - Path: Assets/Script/FallingObject.cs - Importer: PreviewImporter
+Importing 'GUID: 0effe061c71064063875331787e2d1b4 - Path: Assets/Script/FallingObject.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 0effe061c71064063875331787e2d1b4' -> (Import Result ID: '311ef2813addae4329e319e8db9ee1c3') in 0.000 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5f6da8dfd4fd3beb667082da1b2c70dc DependenciesID=5fa626caf7b161bcae23c18c56c61973 StaticDependenciesID=fd08509279ecd1a2caa50de2f0cc5c15 
 Number of updated asset objects reloaded before import = 0
 Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+WARNING: Shader Unsupported: 'Universal Render Pipeline/VR/SpatialMapping/Wireframe' - All subshaders removed
+WARNING: Shader Did you use #pragma only_renderers and omit this platform?
+WARNING: Shader If subshaders removal was intentional, you may have forgotten turning Fallback off?
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Unloading 26 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 26 unused Assets / (2.9 MB). Loaded Objects now: 8726.
+Memory consumption went from 200.6 MB to 197.7 MB.
+Total: 13.917958 ms (FindLiveObjects: 0.685041 ms CreateObjectMapping: 0.231792 ms MarkObjects: 12.490458 ms  DeleteObjects: 0.302708 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-15T07:58:31.507156Z
+  Time since last request: 35855.3215072919993 seconds.
+  importAddress: GUID: 89a4f371357e046f9828e0a85fbc051c - Path: Assets/Scenes/CatchGame.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 89a4f371357e046f9828e0a85fbc051c - Path: Assets/Scenes/CatchGame.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 89a4f371357e046f9828e0a85fbc051c' -> (Import Result ID: '028c9b2d5ef0588ea7f0dec31c3625c1') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5c8c1fce4d667d1a027d999c4b9c9083 DependenciesID=7b54452425dd13e5d8140c83fcb5460c StaticDependenciesID=ae72ca24221c9c0aac9ae753efbccce4 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+Editor requested this worker to shutdown with reason: Editor is closing down
+AcceleratorClientConnectionCallback - disconnected - :0
+Thread 0x17ad07000 may have been prematurely finalized
+Thread 0x17ac07000 may have been prematurely finalized
+AssetImportWorker is now disconnected from the server
+Process exiting
+[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 0
